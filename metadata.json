@@ -1,0 +1,6 @@
+{
+  "name": "AI Studio Pro — Multimodal AI Workstation",
+  "description": "Professional multimodal AI development studio powered by Gemini models for text reasoning, image generation, video creation, and app generation with live previews.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

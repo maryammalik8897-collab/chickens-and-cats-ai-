@@ -1,0 +1,1837 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://chickens-and-cats.ai.studio/
+Subject: =?utf-8?Q?AI=20Studio=20Pro=20=E2=80=94=20Multimodal=20AI=20Workstation?=
+Date: Thu, 10 Dec 2026 12:26:58 GMT
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--kszJHd8c69icr8df1T1KDaK59S4msJWZDyDlAj1pn3----"
+
+
+------MultipartBoundary--kszJHd8c69icr8df1T1KDaK59S4msJWZDyDlAj1pn3----
+Content-Type: text/html
+Content-ID: <frame-BE19A3831E288C0121FBFAA456539EC0@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://chickens-and-cats.ai.studio/
+
+<!DOCTYPE html><html lang=3D"en" class=3D"dark"><head><meta http-equiv=3D"C=
+ontent-Type" content=3D"text/html; charset=3DUTF-8">
+   =20
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=
+=3D1.0">
+    <title>AI Studio Pro =E2=80=94 Multimodal AI Workstation</title>
+    <meta name=3D"description" content=3D"Professional multimodal AI develo=
+pment studio powered by Gemini models for text reasoning, image generation,=
+ video creation, and app generation with live previews.">
+    <meta property=3D"og:title" content=3D"AI Studio Pro =E2=80=94 Multimod=
+al AI Workstation">
+    <meta property=3D"og:description" content=3D"Professional multimodal AI=
+ development studio powered by Gemini models for text reasoning, image gene=
+ration, video creation, and app generation with live previews.">
+    <meta property=3D"og:type" content=3D"website">
+    <meta name=3D"twitter:card" content=3D"summary_large_image">
+    <link rel=3D"preconnect" href=3D"https://fonts.googleapis.com/">
+    <link rel=3D"preconnect" href=3D"https://fonts.gstatic.com/" crossorigi=
+n=3D"">
+    <link href=3D"https://fonts.googleapis.com/css2?family=3DJetBrains+Mono=
+:wght@400;500;600&amp;family=3DPlus+Jakarta+Sans:wght@400;500;600;700&amp;d=
+isplay=3Dswap" rel=3D"stylesheet">
+   =20
+    <link rel=3D"stylesheet" crossorigin=3D"" href=3D"https://chickens-and-=
+cats.ai.studio/assets/index-DoUQraMg.css">
+  </head>
+  <body>
+    <div id=3D"root"><div class=3D"relative flex h-screen w-screen overflow=
+-hidden bg-gradient-to-b from-[#070b13] via-[#0a101b] to-[#080d16] text-sla=
+te-100 font-sans"><canvas data-testid=3D"snow-canvas" data-intensity=3D"ste=
+ady" aria-hidden=3D"true" class=3D"pointer-events-none fixed inset-0 z-30 h=
+-full w-full" width=3D"1280" height=3D"585"></canvas><aside aria-label=3D"P=
+rimary Workspace Navigation" class=3D"fixed md:static inset-y-0 left-0 z-50=
+ w-64 bg-[#101724]/95 border-r border-[#233046] flex flex-col shrink-0 sele=
+ct-none transition-transform duration-200 -translate-x-full md:translate-x-=
+0"><div class=3D"h-16 px-5 flex items-center justify-between border-b borde=
+r-[#233046]"><div class=3D"flex items-center gap-3"><div class=3D"w-9 h-9 r=
+ounded-xl bg-gradient-to-tr from-sky-600 via-blue-600 to-indigo-500 flex it=
+ems-center justify-center shadow-lg shadow-sky-500/20"><svg xmlns=3D"http:/=
+/www.w3.org/2000/svg" width=3D"24" height=3D"24" viewBox=3D"0 0 24 24" fill=
+=3D"none" stroke=3D"currentColor" stroke-width=3D"2" stroke-linecap=3D"roun=
+d" stroke-linejoin=3D"round" class=3D"lucide lucide-snowflake w-5 h-5 text-=
+white" aria-hidden=3D"true"><path d=3D"m10 20-1.25-2.5L6 18"></path><path d=
+=3D"M10 4 8.75 6.5 6 6"></path><path d=3D"m14 20 1.25-2.5L18 18"></path><pa=
+th d=3D"m14 4 1.25 2.5L18 6"></path><path d=3D"m17 21-3-6h-4"></path><path =
+d=3D"m17 3-3 6 1.5 3"></path><path d=3D"M2 12h6.5L10 9"></path><path d=3D"m=
+20 10-1.5 2 1.5 2"></path><path d=3D"M22 12h-6.5L14 15"></path><path d=3D"m=
+4 10 1.5 2L4 14"></path><path d=3D"m7 21 3-6-1.5-3"></path><path d=3D"m7 3 =
+3 6h4"></path></svg></div><div><h1 class=3D"font-bold text-sm tracking-tigh=
+t text-slate-100 whitespace-nowrap">AI Studio Pro</h1><p class=3D"text-[11p=
+x] text-slate-400 whitespace-nowrap">Snow &amp; Sound Studio</p></div></div=
+><button type=3D"button" aria-label=3D"Close navigation menu" class=3D"md:h=
+idden p-1.5 rounded-lg text-slate-400 hover:text-slate-200 hover:bg-[#19233=
+5]"><svg xmlns=3D"http://www.w3.org/2000/svg" width=3D"24" height=3D"24" vi=
+ewBox=3D"0 0 24 24" fill=3D"none" stroke=3D"currentColor" stroke-width=3D"2=
+" stroke-linecap=3D"round" stroke-linejoin=3D"round" class=3D"lucide lucide=
+-x w-4 h-4" aria-hidden=3D"true"><path d=3D"M18 6 6 18"></path><path d=3D"m=
+6 6 12 12"></path></svg></button></div><nav class=3D"p-3 flex-1 space-y-1 o=
+verflow-y-auto"><div class=3D"px-3 py-2 text-[11px] font-semibold tracking-=
+wide text-slate-500">Workspaces</div><button type=3D"button" class=3D"w-ful=
+l flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-xs font-medium tran=
+sition-colors whitespace-nowrap shrink-0 cursor-pointer bg-sky-500/15 text-=
+sky-300 border border-sky-500/30"><svg xmlns=3D"http://www.w3.org/2000/svg"=
+ width=3D"24" height=3D"24" viewBox=3D"0 0 24 24" fill=3D"none" stroke=3D"c=
+urrentColor" stroke-width=3D"2" stroke-linecap=3D"round" stroke-linejoin=3D=
+"round" class=3D"lucide lucide-message-square w-4 h-4 shrink-0 text-sky-400=
+" aria-hidden=3D"true"><path d=3D"M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.41=
+4.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"=
+></path></svg><span class=3D"truncate">Ask AI</span></button><button type=
+=3D"button" class=3D"w-full flex items-center gap-3 px-3.5 py-2.5 rounded-x=
+l text-xs font-medium transition-colors whitespace-nowrap shrink-0 cursor-p=
+ointer text-slate-400 hover:text-slate-100 hover:bg-[#182234]"><svg xmlns=
+=3D"http://www.w3.org/2000/svg" width=3D"24" height=3D"24" viewBox=3D"0 0 2=
+4 24" fill=3D"none" stroke=3D"currentColor" stroke-width=3D"2" stroke-linec=
+ap=3D"round" stroke-linejoin=3D"round" class=3D"lucide lucide-presentation =
+w-4 h-4 shrink-0 text-slate-500" aria-hidden=3D"true"><path d=3D"M2 3h20"><=
+/path><path d=3D"M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3"></path><path d=
+=3D"m7 21 5-5 5 5"></path></svg><span class=3D"truncate">Slides</span></but=
+ton><button type=3D"button" class=3D"w-full flex items-center gap-3 px-3.5 =
+py-2.5 rounded-xl text-xs font-medium transition-colors whitespace-nowrap s=
+hrink-0 cursor-pointer text-slate-400 hover:text-slate-100 hover:bg-[#18223=
+4]"><svg xmlns=3D"http://www.w3.org/2000/svg" width=3D"24" height=3D"24" vi=
+ewBox=3D"0 0 24 24" fill=3D"none" stroke=3D"currentColor" stroke-width=3D"2=
+" stroke-linecap=3D"round" stroke-linejoin=3D"round" class=3D"lucide lucide=
+-file-text w-4 h-4 shrink-0 text-slate-500" aria-hidden=3D"true"><path d=3D=
+"M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d=
+=3D"M14 2v4a2 2 0 0 0 2 2h4"></path><path d=3D"M10 9H8"></path><path d=3D"M=
+16 13H8"></path><path d=3D"M16 17H8"></path></svg><span class=3D"truncate">=
+Docs</span></button><button type=3D"button" class=3D"w-full flex items-cent=
+er gap-3 px-3.5 py-2.5 rounded-xl text-xs font-medium transition-colors whi=
+tespace-nowrap shrink-0 cursor-pointer text-slate-400 hover:text-slate-100 =
+hover:bg-[#182234]"><svg xmlns=3D"http://www.w3.org/2000/svg" width=3D"24" =
+height=3D"24" viewBox=3D"0 0 24 24" fill=3D"none" stroke=3D"currentColor" s=
+troke-width=3D"2" stroke-linecap=3D"round" stroke-linejoin=3D"round" class=
+=3D"lucide lucide-table2 lucide-table-2 w-4 h-4 shrink-0 text-slate-500" ar=
+ia-hidden=3D"true"><path d=3D"M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4=
+M9 3v18m0 0h10a2 2 0 0 0 2-2V9M9 21H5a2 2 0 0 1-2-2V9m0 0h18"></path></svg>=
+<span class=3D"truncate">Sheets</span></button><button type=3D"button" clas=
+s=3D"w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-xs font-m=
+edium transition-colors whitespace-nowrap shrink-0 cursor-pointer text-slat=
+e-400 hover:text-slate-100 hover:bg-[#182234]"><svg xmlns=3D"http://www.w3.=
+org/2000/svg" width=3D"24" height=3D"24" viewBox=3D"0 0 24 24" fill=3D"none=
+" stroke=3D"currentColor" stroke-width=3D"2" stroke-linecap=3D"round" strok=
+e-linejoin=3D"round" class=3D"lucide lucide-wand-sparkles w-4 h-4 shrink-0 =
+text-slate-500" aria-hidden=3D"true"><path d=3D"m21.64 3.64-1.28-1.28a1.21 =
+1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0=
+ 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72"></path><path d=3D"m14 7 3 3"></pat=
+h><path d=3D"M5 6v4"></path><path d=3D"M19 14v4"></path><path d=3D"M10 2v2"=
+></path><path d=3D"M7 8H3"></path><path d=3D"M21 16h-4"></path><path d=3D"M=
+11 3H9"></path></svg><span class=3D"truncate">Edit Anything</span></button>=
+<button type=3D"button" class=3D"w-full flex items-center gap-3 px-3.5 py-2=
+.5 rounded-xl text-xs font-medium transition-colors whitespace-nowrap shrin=
+k-0 cursor-pointer text-slate-400 hover:text-slate-100 hover:bg-[#182234]">=
+<svg xmlns=3D"http://www.w3.org/2000/svg" width=3D"24" height=3D"24" viewBo=
+x=3D"0 0 24 24" fill=3D"none" stroke=3D"currentColor" stroke-width=3D"2" st=
+roke-linecap=3D"round" stroke-linejoin=3D"round" class=3D"lucide lucide-aud=
+io-lines w-4 h-4 shrink-0 text-slate-500" aria-hidden=3D"true"><path d=3D"M=
+2 10v3"></path><path d=3D"M6 6v11"></path><path d=3D"M10 3v18"></path><path=
+ d=3D"M14 8v7"></path><path d=3D"M18 5v13"></path><path d=3D"M22 10v3"></pa=
+th></svg><span class=3D"truncate">Create Sound</span></button><button type=
+=3D"button" class=3D"w-full flex items-center gap-3 px-3.5 py-2.5 rounded-x=
+l text-xs font-medium transition-colors whitespace-nowrap shrink-0 cursor-p=
+ointer text-slate-400 hover:text-slate-100 hover:bg-[#182234]"><svg xmlns=
+=3D"http://www.w3.org/2000/svg" width=3D"24" height=3D"24" viewBox=3D"0 0 2=
+4 24" fill=3D"none" stroke=3D"currentColor" stroke-width=3D"2" stroke-linec=
+ap=3D"round" stroke-linejoin=3D"round" class=3D"lucide lucide-video w-4 h-4=
+ shrink-0 text-slate-500" aria-hidden=3D"true"><path d=3D"m16 13 5.223 3.48=
+2a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5"></path><rect x=3D=
+"2" y=3D"6" width=3D"14" height=3D"12" rx=3D"2"></rect></svg><span class=3D=
+"truncate">Create Video</span></button><button type=3D"button" class=3D"w-f=
+ull flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-xs font-medium tr=
+ansition-colors whitespace-nowrap shrink-0 cursor-pointer text-slate-400 ho=
+ver:text-slate-100 hover:bg-[#182234]"><svg xmlns=3D"http://www.w3.org/2000=
+/svg" width=3D"24" height=3D"24" viewBox=3D"0 0 24 24" fill=3D"none" stroke=
+=3D"currentColor" stroke-width=3D"2" stroke-linecap=3D"round" stroke-linejo=
+in=3D"round" class=3D"lucide lucide-code-xml w-4 h-4 shrink-0 text-slate-50=
+0" aria-hidden=3D"true"><path d=3D"m18 16 4-4-4-4"></path><path d=3D"m6 8-4=
+ 4 4 4"></path><path d=3D"m14.5 4-5 16"></path></svg><span class=3D"truncat=
+e">App Builder</span></button><button type=3D"button" class=3D"w-full flex =
+items-center gap-3 px-3.5 py-2.5 rounded-xl text-xs font-medium transition-=
+colors whitespace-nowrap shrink-0 cursor-pointer text-slate-400 hover:text-=
+slate-100 hover:bg-[#182234]"><svg xmlns=3D"http://www.w3.org/2000/svg" wid=
+th=3D"24" height=3D"24" viewBox=3D"0 0 24 24" fill=3D"none" stroke=3D"curre=
+ntColor" stroke-width=3D"2" stroke-linecap=3D"round" stroke-linejoin=3D"rou=
+nd" class=3D"lucide lucide-image w-4 h-4 shrink-0 text-slate-500" aria-hidd=
+en=3D"true"><rect width=3D"18" height=3D"18" x=3D"3" y=3D"3" rx=3D"2" ry=3D=
+"2"></rect><circle cx=3D"9" cy=3D"9" r=3D"2"></circle><path d=3D"m21 15-3.0=
+86-3.086a2 2 0 0 0-2.828 0L6 21"></path></svg><span class=3D"truncate">Imag=
+e Studio</span></button><button type=3D"button" class=3D"w-full flex items-=
+center gap-3 px-3.5 py-2.5 rounded-xl text-xs font-medium transition-colors=
+ whitespace-nowrap shrink-0 cursor-pointer text-slate-400 hover:text-slate-=
+100 hover:bg-[#182234]"><svg xmlns=3D"http://www.w3.org/2000/svg" width=3D"=
+24" height=3D"24" viewBox=3D"0 0 24 24" fill=3D"none" stroke=3D"currentColo=
+r" stroke-width=3D"2" stroke-linecap=3D"round" stroke-linejoin=3D"round" cl=
+ass=3D"lucide lucide-sparkles w-4 h-4 shrink-0 text-slate-500" aria-hidden=
+=3D"true"><path d=3D"M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 =
+1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.59=
+4l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-=
+1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"></path><path d=
+=3D"M20 2v4"></path><path d=3D"M22 4h-4"></path><circle cx=3D"4" cy=3D"20" =
+r=3D"2"></circle></svg><span class=3D"truncate">Prompt Workbench</span></bu=
+tton><button type=3D"button" class=3D"w-full flex items-center gap-3 px-3.5=
+ py-2.5 rounded-xl text-xs font-medium transition-colors whitespace-nowrap =
+shrink-0 cursor-pointer text-slate-400 hover:text-slate-100 hover:bg-[#1822=
+34]"><svg xmlns=3D"http://www.w3.org/2000/svg" width=3D"24" height=3D"24" v=
+iewBox=3D"0 0 24 24" fill=3D"none" stroke=3D"currentColor" stroke-width=3D"=
+2" stroke-linecap=3D"round" stroke-linejoin=3D"round" class=3D"lucide lucid=
+e-cpu w-4 h-4 shrink-0 text-slate-500" aria-hidden=3D"true"><path d=3D"M12 =
+20v2"></path><path d=3D"M12 2v2"></path><path d=3D"M17 20v2"></path><path d=
+=3D"M17 2v2"></path><path d=3D"M2 12h2"></path><path d=3D"M2 17h2"></path><=
+path d=3D"M2 7h2"></path><path d=3D"M20 12h2"></path><path d=3D"M20 17h2"><=
+/path><path d=3D"M20 7h2"></path><path d=3D"M7 20v2"></path><path d=3D"M7 2=
+v2"></path><rect x=3D"4" y=3D"4" width=3D"16" height=3D"16" rx=3D"2"></rect=
+><rect x=3D"8" y=3D"8" width=3D"8" height=3D"8" rx=3D"1"></rect></svg><span=
+ class=3D"truncate">Model Hub</span></button><button type=3D"button" class=
+=3D"w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-xs font-me=
+dium transition-colors whitespace-nowrap shrink-0 cursor-pointer text-slate=
+-400 hover:text-slate-100 hover:bg-[#182234]"><svg xmlns=3D"http://www.w3.o=
+rg/2000/svg" width=3D"24" height=3D"24" viewBox=3D"0 0 24 24" fill=3D"none"=
+ stroke=3D"currentColor" stroke-width=3D"2" stroke-linecap=3D"round" stroke=
+-linejoin=3D"round" class=3D"lucide lucide-palette w-4 h-4 shrink-0 text-sl=
+ate-500" aria-hidden=3D"true"><path d=3D"M12 22a1 1 0 0 1 0-20 10 9 0 0 1 1=
+0 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.=
+8z"></path><circle cx=3D"13.5" cy=3D"6.5" r=3D".5" fill=3D"currentColor"></=
+circle><circle cx=3D"17.5" cy=3D"10.5" r=3D".5" fill=3D"currentColor"></cir=
+cle><circle cx=3D"6.5" cy=3D"12.5" r=3D".5" fill=3D"currentColor"></circle>=
+<circle cx=3D"8.5" cy=3D"7.5" r=3D".5" fill=3D"currentColor"></circle></svg=
+><span class=3D"truncate">Design System</span></button></nav><div class=3D"=
+p-3 border-t border-[#233046] space-y-3"><div class=3D"bg-[#0b111c]/90 bord=
+er border-[#233046] rounded-xl p-3 space-y-3"><div class=3D"flex items-cent=
+er justify-between gap-2"><span class=3D"text-xs font-semibold text-slate-2=
+00 flex items-center gap-1.5 whitespace-nowrap"><svg xmlns=3D"http://www.w3=
+.org/2000/svg" width=3D"24" height=3D"24" viewBox=3D"0 0 24 24" fill=3D"non=
+e" stroke=3D"currentColor" stroke-width=3D"2" stroke-linecap=3D"round" stro=
+ke-linejoin=3D"round" class=3D"lucide lucide-snowflake w-3.5 h-3.5 text-sky=
+-300 shrink-0" aria-hidden=3D"true"><path d=3D"m10 20-1.25-2.5L6 18"></path=
+><path d=3D"M10 4 8.75 6.5 6 6"></path><path d=3D"m14 20 1.25-2.5L18 18"></=
+path><path d=3D"m14 4 1.25 2.5L18 6"></path><path d=3D"m17 21-3-6h-4"></pat=
+h><path d=3D"m17 3-3 6 1.5 3"></path><path d=3D"M2 12h6.5L10 9"></path><pat=
+h d=3D"m20 10-1.5 2 1.5 2"></path><path d=3D"M22 12h-6.5L14 15"></path><pat=
+h d=3D"m4 10 1.5 2L4 14"></path><path d=3D"m7 21 3-6-1.5-3"></path><path d=
+=3D"m7 3 3 6h4"></path></svg><span>Snow Sound</span></span><button type=3D"=
+button" aria-label=3D"Play snow sound" class=3D"px-2.5 py-1 rounded-lg text=
+-[11px] font-medium flex items-center gap-1.5 transition-colors whitespace-=
+nowrap shrink-0 cursor-pointer bg-[#182234] text-slate-400 hover:text-slate=
+-200 border border-[#25334a]"><svg xmlns=3D"http://www.w3.org/2000/svg" wid=
+th=3D"24" height=3D"24" viewBox=3D"0 0 24 24" fill=3D"none" stroke=3D"curre=
+ntColor" stroke-width=3D"2" stroke-linecap=3D"round" stroke-linejoin=3D"rou=
+nd" class=3D"lucide lucide-volume-x w-3 h-3" aria-hidden=3D"true"><path d=
+=3D"M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3=
+a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.70=
+5.705 0 0 0 11 19.298z"></path><line x1=3D"22" x2=3D"16" y1=3D"9" y2=3D"15"=
+></line><line x1=3D"16" x2=3D"22" y1=3D"9" y2=3D"15"></line></svg><span>Off=
+</span></button></div><div class=3D"grid grid-cols-4 gap-1 bg-[#101724] p-1=
+ rounded-lg border border-[#233046]"><button type=3D"button" class=3D"py-1 =
+rounded-md text-[10px] font-medium transition-colors cursor-pointer text-sl=
+ate-400 hover:text-slate-200">Off</button><button type=3D"button" class=3D"=
+py-1 rounded-md text-[10px] font-medium transition-colors cursor-pointer te=
+xt-slate-400 hover:text-slate-200">Light</button><button type=3D"button" cl=
+ass=3D"py-1 rounded-md text-[10px] font-medium transition-colors cursor-poi=
+nter bg-sky-600 text-white">Steady</button><button type=3D"button" class=3D=
+"py-1 rounded-md text-[10px] font-medium transition-colors cursor-pointer t=
+ext-slate-400 hover:text-slate-200">Heavy</button></div><div class=3D"space=
+-y-1"><div class=3D"flex items-center justify-between text-[11px] text-slat=
+e-400"><label for=3D"snow-volume-slider">Snow Volume</label><span class=3D"=
+font-mono tabular-nums">60%</span></div><input id=3D"snow-volume-slider" mi=
+n=3D"0" max=3D"100" class=3D"w-full accent-sky-500 h-1.5 bg-[#182234] round=
+ed-lg cursor-pointer" type=3D"range" value=3D"60"></div><div class=3D"text-=
+[11px] text-slate-500">Mode: Steady Snow</div></div><button type=3D"button"=
+ class=3D"w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-xs f=
+ont-medium text-slate-400 hover:text-slate-200 hover:bg-[#182234] transitio=
+n-colors whitespace-nowrap shrink-0 cursor-pointer"><svg xmlns=3D"http://ww=
+w.w3.org/2000/svg" width=3D"24" height=3D"24" viewBox=3D"0 0 24 24" fill=3D=
+"none" stroke=3D"currentColor" stroke-width=3D"2" stroke-linecap=3D"round" =
+stroke-linejoin=3D"round" class=3D"lucide lucide-settings w-4 h-4 text-slat=
+e-500" aria-hidden=3D"true"><path d=3D"M9.671 4.136a2.34 2.34 0 0 1 4.659 0=
+ 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3=
+.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1=
+-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 =
+0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"></path>=
+<circle cx=3D"12" cy=3D"12" r=3D"3"></circle></svg><span>System Settings</s=
+pan></button></div></aside><div class=3D"relative z-10 flex-1 flex flex-col=
+ h-full overflow-hidden min-w-0"><header class=3D"px-3 sm:px-5 py-2.5 bg-[#=
+101724]/92 border-b border-[#233046] flex flex-wrap items-center justify-be=
+tween gap-2.5 shrink-0 z-10"><div class=3D"flex items-center gap-2 min-w-0 =
+order-1"><button type=3D"button" aria-label=3D"Open workspace menu" class=
+=3D"md:hidden p-2 rounded-lg bg-[#0b111c] border border-[#233046] text-slat=
+e-300 hover:text-white shrink-0"><svg xmlns=3D"http://www.w3.org/2000/svg" =
+width=3D"24" height=3D"24" viewBox=3D"0 0 24 24" fill=3D"none" stroke=3D"cu=
+rrentColor" stroke-width=3D"2" stroke-linecap=3D"round" stroke-linejoin=3D"=
+round" class=3D"lucide lucide-menu w-4 h-4" aria-hidden=3D"true"><path d=3D=
+"M4 5h16"></path><path d=3D"M4 12h16"></path><path d=3D"M4 19h16"></path></=
+svg></button><div class=3D"flex items-center gap-2 bg-[#0b111c] border bord=
+er-[#233046] rounded-xl px-2.5 py-1.5 min-w-0 max-w-[180px] sm:max-w-[215px=
+] overflow-hidden"><svg xmlns=3D"http://www.w3.org/2000/svg" width=3D"24" h=
+eight=3D"24" viewBox=3D"0 0 24 24" fill=3D"none" stroke=3D"currentColor" st=
+roke-width=3D"2" stroke-linecap=3D"round" stroke-linejoin=3D"round" class=
+=3D"lucide lucide-cpu w-4 h-4 text-sky-400 shrink-0" aria-hidden=3D"true"><=
+path d=3D"M12 20v2"></path><path d=3D"M12 2v2"></path><path d=3D"M17 20v2">=
+</path><path d=3D"M17 2v2"></path><path d=3D"M2 12h2"></path><path d=3D"M2 =
+17h2"></path><path d=3D"M2 7h2"></path><path d=3D"M20 12h2"></path><path d=
+=3D"M20 17h2"></path><path d=3D"M20 7h2"></path><path d=3D"M7 20v2"></path>=
+<path d=3D"M7 2v2"></path><rect x=3D"4" y=3D"4" width=3D"16" height=3D"16" =
+rx=3D"2"></rect><rect x=3D"8" y=3D"8" width=3D"8" height=3D"8" rx=3D"1"></r=
+ect></svg><label for=3D"topbar-model-select" class=3D"sr-only">Active Gemin=
+i Model</label><select id=3D"topbar-model-select" class=3D"bg-transparent t=
+ext-xs font-medium text-slate-200 outline-none cursor-pointer w-full min-w-=
+0 truncate"><option value=3D"gemini-4-hydrogen" class=3D"bg-[#101724] text-=
+slate-200">Gemini 4 Hydrogen (Free Default)</option><option value=3D"gemini=
+-3.5-flash" class=3D"bg-[#101724] text-slate-200">Gemini 3.5 Flash (Reliabl=
+e)</option><option value=3D"gemini-3.5-flash-lite" class=3D"bg-[#101724] te=
+xt-slate-200">Gemini 3.5 Flash Lite (Fast Free)</option><option value=3D"ge=
+mini-4-carbon" class=3D"bg-[#101724] text-slate-200">Gemini 4 Carbon (Deep =
+Reasoning)</option><option value=3D"gemini-4-neon" class=3D"bg-[#101724] te=
+xt-slate-200">Gemini 4 Neon (High-Speed Agent)</option><option value=3D"gem=
+ini-3.1-flash-lite" class=3D"bg-[#101724] text-slate-200">Gemini 3.1 Flash =
+Lite (Free Failover)</option></select></div></div><nav aria-label=3D"Top St=
+udio Switcher" class=3D"order-3 xl:order-2 w-full xl:w-auto flex items-cent=
+er gap-1 bg-[#0b111c] p-1 rounded-xl border border-[#233046] overflow-x-aut=
+o"><button type=3D"button" aria-current=3D"page" class=3D"flex items-center=
+ gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium transition-colors whi=
+tespace-nowrap shrink-0 cursor-pointer bg-sky-600 text-white shadow-sm"><sv=
+g xmlns=3D"http://www.w3.org/2000/svg" width=3D"24" height=3D"24" viewBox=
+=3D"0 0 24 24" fill=3D"none" stroke=3D"currentColor" stroke-width=3D"2" str=
+oke-linecap=3D"round" stroke-linejoin=3D"round" class=3D"lucide lucide-mess=
+age-square w-3.5 h-3.5 shrink-0" aria-hidden=3D"true"><path d=3D"M22 17a2 2=
+ 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2=
+ 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"></path></svg><span>Ask AI</span></button><b=
+utton type=3D"button" class=3D"flex items-center gap-1.5 px-2.5 py-1.5 roun=
+ded-lg text-xs font-medium transition-colors whitespace-nowrap shrink-0 cur=
+sor-pointer text-slate-400 hover:text-slate-100 hover:bg-[#182234]"><svg xm=
+lns=3D"http://www.w3.org/2000/svg" width=3D"24" height=3D"24" viewBox=3D"0 =
+0 24 24" fill=3D"none" stroke=3D"currentColor" stroke-width=3D"2" stroke-li=
+necap=3D"round" stroke-linejoin=3D"round" class=3D"lucide lucide-presentati=
+on w-3.5 h-3.5 shrink-0" aria-hidden=3D"true"><path d=3D"M2 3h20"></path><p=
+ath d=3D"M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3"></path><path d=3D"m7 21 =
+5-5 5 5"></path></svg><span>Slides</span></button><button type=3D"button" c=
+lass=3D"flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-med=
+ium transition-colors whitespace-nowrap shrink-0 cursor-pointer text-slate-=
+400 hover:text-slate-100 hover:bg-[#182234]"><svg xmlns=3D"http://www.w3.or=
+g/2000/svg" width=3D"24" height=3D"24" viewBox=3D"0 0 24 24" fill=3D"none" =
+stroke=3D"currentColor" stroke-width=3D"2" stroke-linecap=3D"round" stroke-=
+linejoin=3D"round" class=3D"lucide lucide-file-text w-3.5 h-3.5 shrink-0" a=
+ria-hidden=3D"true"><path d=3D"M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 =
+2 0 0 0 2-2V7Z"></path><path d=3D"M14 2v4a2 2 0 0 0 2 2h4"></path><path d=
+=3D"M10 9H8"></path><path d=3D"M16 13H8"></path><path d=3D"M16 17H8"></path=
+></svg><span>Docs</span></button><button type=3D"button" class=3D"flex item=
+s-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium transition-co=
+lors whitespace-nowrap shrink-0 cursor-pointer text-slate-400 hover:text-sl=
+ate-100 hover:bg-[#182234]"><svg xmlns=3D"http://www.w3.org/2000/svg" width=
+=3D"24" height=3D"24" viewBox=3D"0 0 24 24" fill=3D"none" stroke=3D"current=
+Color" stroke-width=3D"2" stroke-linecap=3D"round" stroke-linejoin=3D"round=
+" class=3D"lucide lucide-table2 lucide-table-2 w-3.5 h-3.5 shrink-0" aria-h=
+idden=3D"true"><path d=3D"M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3=
+v18m0 0h10a2 2 0 0 0 2-2V9M9 21H5a2 2 0 0 1-2-2V9m0 0h18"></path></svg><spa=
+n>Sheets</span></button><button type=3D"button" class=3D"flex items-center =
+gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium transition-colors whit=
+espace-nowrap shrink-0 cursor-pointer text-slate-400 hover:text-slate-100 h=
+over:bg-[#182234]"><svg xmlns=3D"http://www.w3.org/2000/svg" width=3D"24" h=
+eight=3D"24" viewBox=3D"0 0 24 24" fill=3D"none" stroke=3D"currentColor" st=
+roke-width=3D"2" stroke-linecap=3D"round" stroke-linejoin=3D"round" class=
+=3D"lucide lucide-wand-sparkles w-3.5 h-3.5 shrink-0" aria-hidden=3D"true">=
+<path d=3D"m21.64 3.64-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.2=
+1 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.=
+72"></path><path d=3D"m14 7 3 3"></path><path d=3D"M5 6v4"></path><path d=
+=3D"M19 14v4"></path><path d=3D"M10 2v2"></path><path d=3D"M7 8H3"></path><=
+path d=3D"M21 16h-4"></path><path d=3D"M11 3H9"></path></svg><span>Edit Any=
+thing</span></button><button type=3D"button" class=3D"flex items-center gap=
+-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium transition-colors whitesp=
+ace-nowrap shrink-0 cursor-pointer text-slate-400 hover:text-slate-100 hove=
+r:bg-[#182234]"><svg xmlns=3D"http://www.w3.org/2000/svg" width=3D"24" heig=
+ht=3D"24" viewBox=3D"0 0 24 24" fill=3D"none" stroke=3D"currentColor" strok=
+e-width=3D"2" stroke-linecap=3D"round" stroke-linejoin=3D"round" class=3D"l=
+ucide lucide-code-xml w-3.5 h-3.5 shrink-0" aria-hidden=3D"true"><path d=3D=
+"m18 16 4-4-4-4"></path><path d=3D"m6 8-4 4 4 4"></path><path d=3D"m14.5 4-=
+5 16"></path></svg><span>App Builder</span></button></nav><div class=3D"fle=
+x items-center gap-2 shrink-0 order-2 xl:order-3"><button type=3D"button" a=
+ria-label=3D"Snow intensity: Steady Snow" class=3D"hidden sm:flex items-cen=
+ter gap-1.5 px-3 py-1.5 bg-[#0b111c] border border-[#233046] hover:border-s=
+ky-500/50 rounded-xl text-xs font-medium text-slate-300 transition-colors w=
+hitespace-nowrap shrink-0 cursor-pointer"><svg xmlns=3D"http://www.w3.org/2=
+000/svg" width=3D"24" height=3D"24" viewBox=3D"0 0 24 24" fill=3D"none" str=
+oke=3D"currentColor" stroke-width=3D"2" stroke-linecap=3D"round" stroke-lin=
+ejoin=3D"round" class=3D"lucide lucide-snowflake w-3.5 h-3.5 text-sky-300" =
+aria-hidden=3D"true"><path d=3D"m10 20-1.25-2.5L6 18"></path><path d=3D"M10=
+ 4 8.75 6.5 6 6"></path><path d=3D"m14 20 1.25-2.5L18 18"></path><path d=3D=
+"m14 4 1.25 2.5L18 6"></path><path d=3D"m17 21-3-6h-4"></path><path d=3D"m1=
+7 3-3 6 1.5 3"></path><path d=3D"M2 12h6.5L10 9"></path><path d=3D"m20 10-1=
+.5 2 1.5 2"></path><path d=3D"M22 12h-6.5L14 15"></path><path d=3D"m4 10 1.=
+5 2L4 14"></path><path d=3D"m7 21 3-6-1.5-3"></path><path d=3D"m7 3 3 6h4">=
+</path></svg><span>Steady Snow</span></button><button type=3D"button" aria-=
+label=3D"Turn on snow ambience" class=3D"flex items-center gap-1.5 px-3 py-=
+1.5 border rounded-xl text-xs font-medium transition-colors whitespace-nowr=
+ap shrink-0 cursor-pointer bg-[#0b111c] border-[#233046] text-slate-300 hov=
+er:border-slate-500"><svg xmlns=3D"http://www.w3.org/2000/svg" width=3D"24"=
+ height=3D"24" viewBox=3D"0 0 24 24" fill=3D"none" stroke=3D"currentColor" =
+stroke-width=3D"2" stroke-linecap=3D"round" stroke-linejoin=3D"round" class=
+=3D"lucide lucide-volume-x w-3.5 h-3.5 text-slate-400" aria-hidden=3D"true"=
+><path d=3D"M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5=
+.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3=
+.384A.705.705 0 0 0 11 19.298z"></path><line x1=3D"22" x2=3D"16" y1=3D"9" y=
+2=3D"15"></line><line x1=3D"16" x2=3D"22" y1=3D"9" y2=3D"15"></line></svg><=
+span class=3D"hidden md:inline">Snow Audio</span></button><button type=3D"b=
+utton" aria-label=3D"Open secrets and system settings" class=3D"flex items-=
+center gap-2 px-3 py-1.5 bg-[#182234] border border-[#233046] hover:border-=
+slate-500 rounded-xl text-xs font-medium text-slate-300 transition-colors w=
+hitespace-nowrap shrink-0 cursor-pointer"><svg xmlns=3D"http://www.w3.org/2=
+000/svg" width=3D"24" height=3D"24" viewBox=3D"0 0 24 24" fill=3D"none" str=
+oke=3D"currentColor" stroke-width=3D"2" stroke-linecap=3D"round" stroke-lin=
+ejoin=3D"round" class=3D"lucide lucide-key w-3.5 h-3.5 text-emerald-400" ar=
+ia-hidden=3D"true"><path d=3D"m15.5 7.5 2.3 2.3a1 1 0 0 0 1.4 0l2.1-2.1a1 1=
+ 0 0 0 0-1.4L19 4"></path><path d=3D"m21 2-9.6 9.6"></path><circle cx=3D"7.=
+5" cy=3D"15.5" r=3D"5.5"></circle></svg><span class=3D"hidden sm:inline">Se=
+ttings</span></button></div></header><main class=3D"flex-1 flex flex-col ov=
+erflow-hidden min-h-0"><div class=3D"flex-1 flex flex-col h-full bg-[#0a0f1=
+8]/88 overflow-hidden"><div class=3D"min-h-14 px-4 sm:px-6 py-2 border-b bo=
+rder-[#233046] flex flex-wrap items-center justify-between gap-3 bg-[#10172=
+4]/85 shrink-0"><div class=3D"flex items-center gap-2"><svg xmlns=3D"http:/=
+/www.w3.org/2000/svg" width=3D"24" height=3D"24" viewBox=3D"0 0 24 24" fill=
+=3D"none" stroke=3D"currentColor" stroke-width=3D"2" stroke-linecap=3D"roun=
+d" stroke-linejoin=3D"round" class=3D"lucide lucide-message-square w-4 h-4 =
+text-sky-400" aria-hidden=3D"true"><path d=3D"M22 17a2 2 0 0 1-2 2H6.828a2 =
+2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2=
+ 0 0 1 2 2z"></path></svg><h2 class=3D"text-xs font-semibold tracking-wide =
+text-slate-200">Ask AI &amp; Sound</h2></div><div class=3D"flex items-cente=
+r gap-2 flex-wrap"><div class=3D"flex items-center gap-2 bg-[#0b111c] borde=
+r border-[#233046] rounded-lg px-2.5 py-1"><label for=3D"ask-voice-select" =
+class=3D"text-[11px] text-slate-400">Voice</label><select id=3D"ask-voice-s=
+elect" class=3D"bg-transparent text-xs text-slate-200 outline-none cursor-p=
+ointer"><option value=3D"Puck" class=3D"bg-[#101724]">Puck =E2=80=94 Youthf=
+ul Boy Voice</option><option value=3D"Fenrir" class=3D"bg-[#101724]">Fenrir=
+ =E2=80=94 Deep Male Voice</option><option value=3D"Charon" class=3D"bg-[#1=
+01724]">Charon =E2=80=94 Calm Male Voice</option><option value=3D"Zephyr" c=
+lass=3D"bg-[#101724]">Zephyr =E2=80=94 Warm &amp; Natural</option><option v=
+alue=3D"Kore" class=3D"bg-[#101724]">Kore =E2=80=94 Clear &amp; Studio</opt=
+ion></select></div><button type=3D"button" aria-label=3D"Allow microphone a=
+ccess" class=3D"flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs fo=
+nt-medium border transition-colors whitespace-nowrap shrink-0 cursor-pointe=
+r bg-[#182234] hover:bg-[#212e45] border-[#233046] text-slate-300"><svg xml=
+ns=3D"http://www.w3.org/2000/svg" width=3D"24" height=3D"24" viewBox=3D"0 0=
+ 24 24" fill=3D"none" stroke=3D"currentColor" stroke-width=3D"2" stroke-lin=
+ecap=3D"round" stroke-linejoin=3D"round" class=3D"lucide lucide-mic w-3.5 h=
+-3.5" aria-hidden=3D"true"><path d=3D"M12 19v3"></path><path d=3D"M19 10v2a=
+7 7 0 0 1-14 0v-2"></path><rect x=3D"9" y=3D"2" width=3D"6" height=3D"13" r=
+x=3D"3"></rect></svg><span>Allow Mic</span></button><button type=3D"button"=
+ class=3D"flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-med=
+ium border transition-colors whitespace-nowrap shrink-0 cursor-pointer bg-[=
+#182234] border-[#233046] text-slate-400 hover:text-slate-200"><svg xmlns=
+=3D"http://www.w3.org/2000/svg" width=3D"24" height=3D"24" viewBox=3D"0 0 2=
+4 24" fill=3D"none" stroke=3D"currentColor" stroke-width=3D"2" stroke-linec=
+ap=3D"round" stroke-linejoin=3D"round" class=3D"lucide lucide-volume2 lucid=
+e-volume-2 w-3.5 h-3.5" aria-hidden=3D"true"><path d=3D"M11 4.702a.705.705 =
+0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 =
+0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"=
+></path><path d=3D"M16 9a5 5 0 0 1 0 6"></path><path d=3D"M19.364 18.364a9 =
+9 0 0 0 0-12.728"></path></svg><span>Auto-Speak Off</span></button><button =
+type=3D"button" class=3D"flex items-center gap-1.5 px-3 py-1.5 bg-[#182234]=
+ hover:bg-[#212e45] border border-[#233046] rounded-lg text-xs text-slate-3=
+00 transition-colors whitespace-nowrap shrink-0 cursor-pointer"><svg xmlns=
+=3D"http://www.w3.org/2000/svg" width=3D"24" height=3D"24" viewBox=3D"0 0 2=
+4 24" fill=3D"none" stroke=3D"currentColor" stroke-width=3D"2" stroke-linec=
+ap=3D"round" stroke-linejoin=3D"round" class=3D"lucide lucide-refresh-cw w-=
+3.5 h-3.5" aria-hidden=3D"true"><path d=3D"M3 12a9 9 0 0 1 9-9 9.75 9.75 0 =
+0 1 6.74 2.74L21 8"></path><path d=3D"M21 3v5h-5"></path><path d=3D"M21 12a=
+9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"></path><path d=3D"M8 16H3v5">=
+</path></svg><span>Clear</span></button></div></div><div class=3D"flex-1 ov=
+erflow-y-auto p-6 space-y-6"><div class=3D"flex items-start gap-4 "><div cl=
+ass=3D"w-8 h-8 rounded-xl flex items-center justify-center shrink-0 bg-[#18=
+2234] border border-[#233046] text-sky-400"><svg xmlns=3D"http://www.w3.org=
+/2000/svg" width=3D"24" height=3D"24" viewBox=3D"0 0 24 24" fill=3D"none" s=
+troke=3D"currentColor" stroke-width=3D"2" stroke-linecap=3D"round" stroke-l=
+inejoin=3D"round" class=3D"lucide lucide-bot w-4 h-4" aria-hidden=3D"true">=
+<path d=3D"M12 8V4H8"></path><rect width=3D"16" height=3D"12" x=3D"4" y=3D"=
+8" rx=3D"2"></rect><path d=3D"M2 14h2"></path><path d=3D"M20 14h2"></path><=
+path d=3D"M15 13v2"></path><path d=3D"M9 13v2"></path></svg></div><div clas=
+s=3D"max-w-2xl rounded-2xl p-4 text-xs leading-relaxed bg-[#101724]/90 bord=
+er border-[#233046] text-slate-200 rounded-tl-none whitespace-pre-wrap"><di=
+v class=3D"font-sans leading-6">Welcome to Ask AI. Type a question, attach =
+an image, or use your mic to ask=E2=80=94and click Listen or enable Auto-Sp=
+eak to hear answers read aloud.</div><div class=3D"flex items-center justif=
+y-between gap-4 mt-3 pt-2 border-t border-[#233046] text-slate-400"><button=
+ type=3D"button" aria-label=3D"Listen to answer" class=3D"inline-flex items=
+-center gap-1.5 text-[11px] font-medium text-sky-400 hover:text-sky-300 tra=
+nsition-colors cursor-pointer"><svg xmlns=3D"http://www.w3.org/2000/svg" wi=
+dth=3D"24" height=3D"24" viewBox=3D"0 0 24 24" fill=3D"none" stroke=3D"curr=
+entColor" stroke-width=3D"2" stroke-linecap=3D"round" stroke-linejoin=3D"ro=
+und" class=3D"lucide lucide-volume2 lucide-volume-2 w-3.5 h-3.5" aria-hidde=
+n=3D"true"><path d=3D"M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1=
+.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.4=
+13l3.383 3.384A.705.705 0 0 0 11 19.298z"></path><path d=3D"M16 9a5 5 0 0 1=
+ 0 6"></path><path d=3D"M19.364 18.364a9 9 0 0 0 0-12.728"></path></svg><sp=
+an>Listen</span></button><span class=3D"text-[10px] tabular-nums">03:26 PM<=
+/span></div></div></div><div></div></div><div class=3D"p-4 bg-[#101724]/85 =
+border-t border-[#233046] shrink-0 space-y-2.5"><form class=3D"flex items-c=
+enter gap-2.5 max-w-4xl mx-auto"><label aria-label=3D"Attach image to quest=
+ion" class=3D"p-3 bg-[#0b111c] hover:bg-[#182234] border border-[#233046] r=
+ounded-xl text-slate-300 cursor-pointer transition-colors shrink-0"><svg xm=
+lns=3D"http://www.w3.org/2000/svg" width=3D"24" height=3D"24" viewBox=3D"0 =
+0 24 24" fill=3D"none" stroke=3D"currentColor" stroke-width=3D"2" stroke-li=
+necap=3D"round" stroke-linejoin=3D"round" class=3D"lucide lucide-upload w-4=
+ h-4" aria-hidden=3D"true"><path d=3D"M12 3v12"></path><path d=3D"m17 8-5-5=
+-5 5"></path><path d=3D"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><=
+/svg><input accept=3D"image/*" multiple=3D"" class=3D"hidden" type=3D"file"=
+></label><button type=3D"button" aria-label=3D"Ask by microphone" class=3D"=
+p-3 border rounded-xl transition-colors shrink-0 cursor-pointer bg-[#0b111c=
+] hover:bg-[#182234] border-[#233046] text-slate-300"><svg xmlns=3D"http://=
+www.w3.org/2000/svg" width=3D"24" height=3D"24" viewBox=3D"0 0 24 24" fill=
+=3D"none" stroke=3D"currentColor" stroke-width=3D"2" stroke-linecap=3D"roun=
+d" stroke-linejoin=3D"round" class=3D"lucide lucide-mic w-4 h-4" aria-hidde=
+n=3D"true"><path d=3D"M12 19v3"></path><path d=3D"M19 10v2a7 7 0 0 1-14 0v-=
+2"></path><rect x=3D"9" y=3D"2" width=3D"6" height=3D"13" rx=3D"3"></rect><=
+/svg></button><input placeholder=3D"Ask anything, attach an image, or tap t=
+he mic..." aria-label=3D"Ask AI question input" class=3D"flex-1 bg-[#0b111c=
+] border border-[#233046] focus:border-sky-500 rounded-xl px-4 py-3 text-xs=
+ text-slate-200 outline-none transition-colors min-w-0" type=3D"text" value=
+=3D""><button type=3D"submit" disabled=3D"" class=3D"px-5 py-3 bg-sky-600 h=
+over:bg-sky-500 disabled:opacity-50 text-white rounded-xl text-xs font-semi=
+bold flex items-center gap-2 shadow-lg shadow-sky-500/20 transition-colors =
+whitespace-nowrap shrink-0 cursor-pointer"><span>Ask</span><svg xmlns=3D"ht=
+tp://www.w3.org/2000/svg" width=3D"24" height=3D"24" viewBox=3D"0 0 24 24" =
+fill=3D"none" stroke=3D"currentColor" stroke-width=3D"2" stroke-linecap=3D"=
+round" stroke-linejoin=3D"round" class=3D"lucide lucide-send w-3.5 h-3.5" a=
+ria-hidden=3D"true"><path d=3D"M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.=
+496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.1=
+12 1.11z"></path><path d=3D"m21.854 2.147-10.94 10.939"></path></svg></butt=
+on></form></div></div></main></div></div></div>
+ =20
+
+
+</body></html>
+------MultipartBoundary--kszJHd8c69icr8df1T1KDaK59S4msJWZDyDlAj1pn3----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://chickens-and-cats.ai.studio/assets/index-DoUQraMg.css
+
+@charset "utf-8";
+
+@layer properties {
+  @supports (((-webkit-hyphens:none)) and (not (margin-trim:block))) or ((-=
+moz-orient:inline) and (not (color:rgb(from red r g b)))) {
+  *, ::before, ::after, ::backdrop { --tw-translate-x: 0; --tw-translate-y:=
+ 0; --tw-translate-z: 0; --tw-rotate-x: initial; --tw-rotate-y: initial; --=
+tw-rotate-z: initial; --tw-skew-x: initial; --tw-skew-y: initial; --tw-spac=
+e-y-reverse: 0; --tw-border-style: solid; --tw-gradient-position: initial; =
+--tw-gradient-from: #0000; --tw-gradient-via: #0000; --tw-gradient-to: #000=
+0; --tw-gradient-stops: initial; --tw-gradient-via-stops: initial; --tw-gra=
+dient-from-position: 0%; --tw-gradient-via-position: 50%; --tw-gradient-to-=
+position: 100%; --tw-leading: initial; --tw-font-weight: initial; --tw-trac=
+king: initial; --tw-ordinal: initial; --tw-slashed-zero: initial; --tw-nume=
+ric-figure: initial; --tw-numeric-spacing: initial; --tw-numeric-fraction: =
+initial; --tw-shadow: 0 0 #0000; --tw-shadow-color: initial; --tw-shadow-al=
+pha: 100%; --tw-inset-shadow: 0 0 #0000; --tw-inset-shadow-color: initial; =
+--tw-inset-shadow-alpha: 100%; --tw-ring-color: initial; --tw-ring-shadow: =
+0 0 #0000; --tw-inset-ring-color: initial; --tw-inset-ring-shadow: 0 0 #000=
+0; --tw-ring-inset: initial; --tw-ring-offset-width: 0px; --tw-ring-offset-=
+color: #fff; --tw-ring-offset-shadow: 0 0 #0000; --tw-outline-style: solid;=
+ --tw-blur: initial; --tw-brightness: initial; --tw-contrast: initial; --tw=
+-grayscale: initial; --tw-hue-rotate: initial; --tw-invert: initial; --tw-o=
+pacity: initial; --tw-saturate: initial; --tw-sepia: initial; --tw-drop-sha=
+dow: initial; --tw-drop-shadow-color: initial; --tw-drop-shadow-alpha: 100%=
+; --tw-drop-shadow-size: initial; --tw-backdrop-blur: initial; --tw-backdro=
+p-brightness: initial; --tw-backdrop-contrast: initial; --tw-backdrop-grays=
+cale: initial; --tw-backdrop-hue-rotate: initial; --tw-backdrop-invert: ini=
+tial; --tw-backdrop-opacity: initial; --tw-backdrop-saturate: initial; --tw=
+-backdrop-sepia: initial; --tw-duration: initial; --tw-scale-x: 1; --tw-sca=
+le-y: 1; --tw-scale-z: 1; }
+}
+}
+
+@layer theme {
+  :root, :host { --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI"=
+, Roboto, "Helvetica Neue", "Noto Sans", Arial, sans-serif, "Apple Color Em=
+oji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; --font-mono:=
+ ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", =
+"Courier New", monospace; --color-red-400: oklch(70.4% .191 22.216); --colo=
+r-amber-200: oklch(92.4% .12 95.746); --color-amber-300: oklch(87.9% .169 9=
+1.605); --color-amber-400: oklch(82.8% .189 84.429); --color-amber-500: okl=
+ch(76.9% .188 70.08); --color-emerald-200: oklch(90.5% .093 164.15); --colo=
+r-emerald-300: oklch(84.5% .143 164.978); --color-emerald-400: oklch(76.5% =
+.177 163.223); --color-emerald-500: oklch(69.6% .17 162.48); --color-emeral=
+d-600: oklch(59.6% .145 163.225); --color-sky-100: oklch(95.1% .026 236.824=
+); --color-sky-200: oklch(90.1% .058 230.902); --color-sky-300: oklch(82.8%=
+ .111 230.318); --color-sky-400: oklch(74.6% .16 232.661); --color-sky-500:=
+ oklch(68.5% .169 237.323); --color-sky-600: oklch(58.8% .158 241.966); --c=
+olor-blue-500: oklch(62.3% .214 259.815); --color-blue-600: oklch(54.6% .24=
+5 262.881); --color-indigo-500: oklch(58.5% .233 277.117); --color-purple-3=
+00: oklch(82.7% .119 306.383); --color-purple-500: oklch(62.7% .265 303.9);=
+ --color-rose-300: oklch(81% .117 11.638); --color-rose-500: oklch(64.5% .2=
+46 16.439); --color-rose-600: oklch(58.6% .253 17.585); --color-slate-50: o=
+klch(98.4% .003 247.858); --color-slate-100: oklch(96.8% .007 247.896); --c=
+olor-slate-200: oklch(92.9% .013 255.508); --color-slate-300: oklch(86.9% .=
+022 252.894); --color-slate-400: oklch(70.4% .04 256.788); --color-slate-50=
+0: oklch(55.4% .046 257.417); --color-slate-600: oklch(44.6% .043 257.281);=
+ --color-slate-800: oklch(27.9% .041 260.031); --color-black: #000; --color=
+-white: #fff; --spacing: .25rem; --container-lg: 32rem; --container-2xl: 42=
+rem; --container-3xl: 48rem; --container-4xl: 56rem; --container-5xl: 64rem=
+; --text-xs: .75rem; --text-xs--line-height: calc(1 / .75); --text-sm: .875=
+rem; --text-sm--line-height: calc(1.25 / .875); --text-base: 1rem; --text-b=
+ase--line-height: calc(1.5 / 1); --text-lg: 1.125rem; --text-lg--line-heigh=
+t: calc(1.75 / 1.125); --text-xl: 1.25rem; --text-xl--line-height: calc(1.7=
+5 / 1.25); --text-2xl: 1.5rem; --text-2xl--line-height: calc(2 / 1.5); --te=
+xt-3xl: 1.875rem; --text-3xl--line-height: calc(2.25 / 1.875); --text-4xl: =
+2.25rem; --text-4xl--line-height: calc(2.5 / 2.25); --font-weight-medium: 5=
+00; --font-weight-semibold: 600; --font-weight-bold: 700; --tracking-tight:=
+ -.025em; --tracking-wide: .025em; --leading-snug: 1.375; --leading-relaxed=
+: 1.625; --radius-md: .375rem; --radius-lg: .5rem; --radius-xl: .75rem; --r=
+adius-2xl: 1rem; --animate-spin: spin 1s linear infinite; --blur-sm: 8px; -=
+-aspect-video: 16 / 9; --default-transition-duration: .15s; --default-trans=
+ition-timing-function: cubic-bezier(.4, 0, .2, 1); --default-font-family: v=
+ar(--font-sans); --default-mono-font-family: var(--font-mono); }
+}
+
+@layer base {
+  *, ::after, ::before, ::backdrop { box-sizing: border-box; border: 0px so=
+lid; margin: 0px; padding: 0px; }
+  ::file-selector-button { box-sizing: border-box; border: 0px solid; margi=
+n: 0px; padding: 0px; }
+  html, :host { text-size-adjust: 100%; tab-size: 4; line-height: 1.5; font=
+-family: var(--default-font-family,-apple-system, BlinkMacSystemFont, "Sego=
+e UI", Roboto, "Helvetica Neue", "Noto Sans", Arial, sans-serif, "Apple Col=
+or Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"); font-f=
+eature-settings: var(--default-font-feature-settings,normal); font-variatio=
+n-settings: var(--default-font-variation-settings,normal); -webkit-tap-high=
+light-color: transparent; }
+  hr { height: 0px; color: inherit; border-top-width: 1px; }
+  abbr:where([title]) { text-decoration: underline dotted; }
+  h1, h2, h3, h4, h5, h6 { font-size: inherit; font-weight: inherit; }
+  a { color: inherit; text-decoration: inherit; }
+  b, strong { font-weight: bolder; }
+  code, kbd, samp, pre { font-family: var(--default-mono-font-family,ui-mon=
+ospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courie=
+r New", monospace); font-feature-settings: var(--default-mono-font-feature-=
+settings,normal); font-variation-settings: var(--default-mono-font-variatio=
+n-settings,normal); font-size: 1em; }
+  small { font-size: 80%; }
+  sub, sup { vertical-align: baseline; font-size: 75%; line-height: 0; posi=
+tion: relative; }
+  sub { bottom: -0.25em; }
+  sup { top: -0.5em; }
+  table { text-indent: 0px; border-color: inherit; border-collapse: collaps=
+e; }
+  progress { vertical-align: baseline; }
+  summary { display: list-item; }
+  ol, ul, menu { list-style: none; }
+  img, svg, video, canvas, audio, iframe, embed, object { vertical-align: m=
+iddle; display: block; }
+  img, video { max-width: 100%; height: auto; }
+  button, input, select, optgroup, textarea { font: inherit; letter-spacing=
+: inherit; color: inherit; opacity: 1; background-color: rgba(0, 0, 0, 0); =
+border-radius: 0px; }
+  ::file-selector-button { font: inherit; letter-spacing: inherit; color: i=
+nherit; opacity: 1; background-color: rgba(0, 0, 0, 0); border-radius: 0px;=
+ }
+  :where(select:is([multiple], [size])) optgroup { font-weight: bolder; }
+  :where(select:is([multiple], [size])) optgroup option { padding-inline-st=
+art: 20px; }
+  ::file-selector-button { margin-inline-end: 4px; }
+  ::placeholder { opacity: 1; }
+  @supports (not ((-webkit-appearance:-apple-pay-button))) or (contain-intr=
+insic-size:1px) {
+  ::placeholder { color: currentcolor; }
+  @supports (color:color-mix(in lab, red, red)) {
+  ::placeholder { color: color-mix(currentcolor, transparent); }
+}
+}
+  textarea { resize: vertical; }
+  ::-webkit-search-decoration { appearance: none; }
+  ::-webkit-date-and-time-value { min-height: 1lh; text-align: inherit; }
+  ::-webkit-datetime-edit { display: inline-flex; }
+  ::-webkit-datetime-edit-fields-wrapper { padding: 0px; }
+  ::-webkit-datetime-edit { padding-block: 0px; }
+  ::-webkit-datetime-edit-year-field { padding-block: 0px; }
+  ::-webkit-datetime-edit-month-field { padding-block: 0px; }
+  ::-webkit-datetime-edit-day-field { padding-block: 0px; }
+  ::-webkit-datetime-edit-hour-field { padding-block: 0px; }
+  ::-webkit-datetime-edit-minute-field { padding-block: 0px; }
+  ::-webkit-datetime-edit-second-field { padding-block: 0px; }
+  ::-webkit-datetime-edit-millisecond-field { padding-block: 0px; }
+  ::-webkit-datetime-edit-meridiem-field { padding-block: 0px; }
+  ::-webkit-calendar-picker-indicator { line-height: 1; }
+  button, input:where([type=3D"button"], [type=3D"reset"], [type=3D"submit"=
+]) { appearance: button; }
+  ::file-selector-button { appearance: button; }
+  ::-webkit-inner-spin-button { height: auto; }
+  ::-webkit-outer-spin-button { height: auto; }
+  [hidden]:where(:not([hidden=3D"until-found"])) { display: none !important=
+; }
+  body { color: var(--color-slate-100); -webkit-font-smoothing: antialiased=
+; background-color: rgb(9, 13, 22); font-family: "Plus Jakarta Sans", sans-=
+serif; }
+  body ::selection { background-color: rgba(0, 165, 239, 0.3); }
+  @supports (color:color-mix(in lab, red, red)) {
+  body ::selection { background-color: color-mix(in oklab, var(--color-sky-=
+500) 30%, transparent); }
+}
+  body::selection { background-color: rgba(0, 165, 239, 0.3); }
+  @supports (color:color-mix(in lab, red, red)) {
+  body::selection { background-color: color-mix(in oklab, var(--color-sky-5=
+00) 30%, transparent); }
+}
+  body ::selection { color: var(--color-sky-200); }
+  body::selection { color: var(--color-sky-200); }
+  code, pre, .font-mono { font-family: "JetBrains Mono", monospace; }
+}
+
+@layer components;
+
+@layer utilities {
+  .pointer-events-none { pointer-events: none; }
+  .sr-only { clip-path: inset(50%); white-space: nowrap; border-width: 0px;=
+ width: 1px; height: 1px; margin: -1px; padding: 0px; position: absolute; o=
+verflow: hidden; }
+  .fixed { position: fixed; }
+  .relative { position: relative; }
+  .static { position: static; }
+  .inset-0 { inset: 0px; }
+  .inset-y-0 { inset-block: 0px; }
+  .left-0 { left: 0px; }
+  .z-10 { z-index: 10; }
+  .z-30 { z-index: 30; }
+  .z-40 { z-index: 40; }
+  .z-50 { z-index: 50; }
+  .order-1 { order: 1; }
+  .order-2 { order: 2; }
+  .order-3 { order: 3; }
+  .mx-6 { margin-inline: calc(var(--spacing) * 6); }
+  .mx-auto { margin-inline: auto; }
+  .my-3 { margin-block: calc(var(--spacing) * 3); }
+  .my-auto { margin-block: auto; }
+  .mt-0\.5 { margin-top: calc(var(--spacing) * .5); }
+  .mt-1 { margin-top: var(--spacing); }
+  .mt-2 { margin-top: calc(var(--spacing) * 2); }
+  .mt-3 { margin-top: calc(var(--spacing) * 3); }
+  .mb-2 { margin-bottom: calc(var(--spacing) * 2); }
+  .line-clamp-2 { -webkit-line-clamp: 2; -webkit-box-orient: vertical; disp=
+lay: -webkit-box; overflow: hidden; }
+  .block { display: block; }
+  .contents { display: contents; }
+  .flex { display: flex; }
+  .grid { display: grid; }
+  .hidden { display: none; }
+  .inline { display: inline; }
+  .inline-flex { display: inline-flex; }
+  .table { display: table; }
+  .aspect-video { aspect-ratio: var(--aspect-video); }
+  .h-1\.5 { height: calc(var(--spacing) * 1.5); }
+  .h-3 { height: calc(var(--spacing) * 3); }
+  .h-3\.5 { height: calc(var(--spacing) * 3.5); }
+  .h-4 { height: calc(var(--spacing) * 4); }
+  .h-5 { height: calc(var(--spacing) * 5); }
+  .h-6 { height: calc(var(--spacing) * 6); }
+  .h-8 { height: calc(var(--spacing) * 8); }
+  .h-9 { height: calc(var(--spacing) * 9); }
+  .h-12 { height: calc(var(--spacing) * 12); }
+  .h-14 { height: calc(var(--spacing) * 14); }
+  .h-16 { height: calc(var(--spacing) * 16); }
+  .h-full { height: 100%; }
+  .h-screen { height: 100vh; }
+  .min-h-0 { min-height: 0px; }
+  .min-h-14 { min-height: calc(var(--spacing) * 14); }
+  .min-h-\[340px\] { min-height: 340px; }
+  .min-h-\[420px\] { min-height: 420px; }
+  .w-3 { width: calc(var(--spacing) * 3); }
+  .w-3\.5 { width: calc(var(--spacing) * 3.5); }
+  .w-4 { width: calc(var(--spacing) * 4); }
+  .w-5 { width: calc(var(--spacing) * 5); }
+  .w-6 { width: calc(var(--spacing) * 6); }
+  .w-8 { width: calc(var(--spacing) * 8); }
+  .w-9 { width: calc(var(--spacing) * 9); }
+  .w-12 { width: calc(var(--spacing) * 12); }
+  .w-64 { width: calc(var(--spacing) * 64); }
+  .w-full { width: 100%; }
+  .w-screen { width: 100vw; }
+  .max-w-2xl { max-width: var(--container-2xl); }
+  .max-w-3xl { max-width: var(--container-3xl); }
+  .max-w-4xl { max-width: var(--container-4xl); }
+  .max-w-5xl { max-width: var(--container-5xl); }
+  .max-w-\[120px\] { max-width: 120px; }
+  .max-w-\[140px\] { max-width: 140px; }
+  .max-w-\[180px\] { max-width: 180px; }
+  .max-w-lg { max-width: var(--container-lg); }
+  .min-w-0 { min-width: 0px; }
+  .min-w-\[115px\] { min-width: 115px; }
+  .min-w-\[175px\] { min-width: 175px; }
+  .min-w-\[180px\] { min-width: 180px; }
+  .flex-1 { flex: 1 1 0%; }
+  .shrink-0 { flex-shrink: 0; }
+  .border-collapse { border-collapse: collapse; }
+  .-translate-x-full { --tw-translate-x: -100%; translate: var(--tw-transla=
+te-x) var(--tw-translate-y); }
+  .translate-x-0 { --tw-translate-x: 0px; translate: var(--tw-translate-x) =
+var(--tw-translate-y); }
+  .transform { transform: var(--tw-rotate-x, ) var(--tw-rotate-y, ) var(--t=
+w-rotate-z, ) var(--tw-skew-x, ) var(--tw-skew-y, ); }
+  .animate-spin { animation: var(--animate-spin); }
+  .cursor-pointer { cursor: pointer; }
+  .resize { resize: both; }
+  .resize-none { resize: none; }
+  .list-disc { list-style-type: disc; }
+  .list-none { list-style-type: none; }
+  .grid-cols-1 { grid-template-columns: repeat(1, minmax(0px, 1fr)); }
+  .grid-cols-2 { grid-template-columns: repeat(2, minmax(0px, 1fr)); }
+  .grid-cols-3 { grid-template-columns: repeat(3, minmax(0px, 1fr)); }
+  .grid-cols-4 { grid-template-columns: repeat(4, minmax(0px, 1fr)); }
+  .flex-col { flex-direction: column; }
+  .flex-row-reverse { flex-direction: row-reverse; }
+  .flex-wrap { flex-wrap: wrap; }
+  .items-center { align-items: center; }
+  .items-start { align-items: flex-start; }
+  .justify-between { justify-content: space-between; }
+  .justify-center { justify-content: center; }
+  .justify-end { justify-content: flex-end; }
+  .gap-1 { gap: var(--spacing); }
+  .gap-1\.5 { gap: calc(var(--spacing) * 1.5); }
+  .gap-2 { gap: calc(var(--spacing) * 2); }
+  .gap-2\.5 { gap: calc(var(--spacing) * 2.5); }
+  .gap-3 { gap: calc(var(--spacing) * 3); }
+  .gap-4 { gap: calc(var(--spacing) * 4); }
+  .gap-5 { gap: calc(var(--spacing) * 5); }
+  .gap-6 { gap: calc(var(--spacing) * 6); }
+  :where(.space-y-1 > :not(:last-child)) { --tw-space-y-reverse: 0; margin-=
+block-start: calc(var(--spacing) * var(--tw-space-y-reverse)); margin-block=
+-end: calc(var(--spacing) * calc(1 - var(--tw-space-y-reverse))); }
+  :where(.space-y-1\.5 > :not(:last-child)) { --tw-space-y-reverse: 0; marg=
+in-block-start: calc(calc(var(--spacing) * 1.5) * var(--tw-space-y-reverse)=
+); margin-block-end: calc(calc(var(--spacing) * 1.5) * calc(1 - var(--tw-sp=
+ace-y-reverse))); }
+  :where(.space-y-2 > :not(:last-child)) { --tw-space-y-reverse: 0; margin-=
+block-start: calc(calc(var(--spacing) * 2) * var(--tw-space-y-reverse)); ma=
+rgin-block-end: calc(calc(var(--spacing) * 2) * calc(1 - var(--tw-space-y-r=
+everse))); }
+  :where(.space-y-2\.5 > :not(:last-child)) { --tw-space-y-reverse: 0; marg=
+in-block-start: calc(calc(var(--spacing) * 2.5) * var(--tw-space-y-reverse)=
+); margin-block-end: calc(calc(var(--spacing) * 2.5) * calc(1 - var(--tw-sp=
+ace-y-reverse))); }
+  :where(.space-y-3 > :not(:last-child)) { --tw-space-y-reverse: 0; margin-=
+block-start: calc(calc(var(--spacing) * 3) * var(--tw-space-y-reverse)); ma=
+rgin-block-end: calc(calc(var(--spacing) * 3) * calc(1 - var(--tw-space-y-r=
+everse))); }
+  :where(.space-y-4 > :not(:last-child)) { --tw-space-y-reverse: 0; margin-=
+block-start: calc(calc(var(--spacing) * 4) * var(--tw-space-y-reverse)); ma=
+rgin-block-end: calc(calc(var(--spacing) * 4) * calc(1 - var(--tw-space-y-r=
+everse))); }
+  :where(.space-y-5 > :not(:last-child)) { --tw-space-y-reverse: 0; margin-=
+block-start: calc(calc(var(--spacing) * 5) * var(--tw-space-y-reverse)); ma=
+rgin-block-end: calc(calc(var(--spacing) * 5) * calc(1 - var(--tw-space-y-r=
+everse))); }
+  :where(.space-y-6 > :not(:last-child)) { --tw-space-y-reverse: 0; margin-=
+block-start: calc(calc(var(--spacing) * 6) * var(--tw-space-y-reverse)); ma=
+rgin-block-end: calc(calc(var(--spacing) * 6) * calc(1 - var(--tw-space-y-r=
+everse))); }
+  :where(.space-y-8 > :not(:last-child)) { --tw-space-y-reverse: 0; margin-=
+block-start: calc(calc(var(--spacing) * 8) * var(--tw-space-y-reverse)); ma=
+rgin-block-end: calc(calc(var(--spacing) * 8) * calc(1 - var(--tw-space-y-r=
+everse))); }
+  :where(.space-y-10 > :not(:last-child)) { --tw-space-y-reverse: 0; margin=
+-block-start: calc(calc(var(--spacing) * 10) * var(--tw-space-y-reverse)); =
+margin-block-end: calc(calc(var(--spacing) * 10) * calc(1 - var(--tw-space-=
+y-reverse))); }
+  .truncate { text-overflow: ellipsis; white-space: nowrap; overflow: hidde=
+n; }
+  .overflow-auto { overflow: auto; }
+  .overflow-hidden { overflow: hidden; }
+  .overflow-x-auto { overflow-x: auto; }
+  .overflow-y-auto { overflow-y: auto; }
+  .rounded { border-radius: 0.25rem; }
+  .rounded-2xl { border-radius: var(--radius-2xl); }
+  .rounded-full { border-radius: 2.14748e+09px; }
+  .rounded-lg { border-radius: var(--radius-lg); }
+  .rounded-md { border-radius: var(--radius-md); }
+  .rounded-xl { border-radius: var(--radius-xl); }
+  .rounded-tl-none { border-top-left-radius: 0px; }
+  .rounded-tr-none { border-top-right-radius: 0px; }
+  .border { border-style: var(--tw-border-style); border-width: 1px; }
+  .border-t { border-top-style: var(--tw-border-style); border-top-width: 1=
+px; }
+  .border-r { border-right-style: var(--tw-border-style); border-right-widt=
+h: 1px; }
+  .border-b { border-bottom-style: var(--tw-border-style); border-bottom-wi=
+dth: 1px; }
+  .border-l-2 { border-left-style: var(--tw-border-style); border-left-widt=
+h: 2px; }
+  .border-dashed { --tw-border-style: dashed; border-style: dashed; }
+  .border-\[\#25334a\] { border-color: rgb(37, 51, 74); }
+  .border-\[\#26354d\] { border-color: rgb(38, 53, 77); }
+  .border-\[\#233046\] { border-color: rgb(35, 48, 70); }
+  .border-amber-500\/30 { border-color: rgba(249, 156, 0, 0.3); }
+  @supports (color:color-mix(in lab, red, red)) {
+  .border-amber-500\/30 { border-color: color-mix(in oklab, var(--color-amb=
+er-500) 30%, transparent); }
+}
+  .border-amber-500\/40 { border-color: rgba(249, 156, 0, 0.4); }
+  @supports (color:color-mix(in lab, red, red)) {
+  .border-amber-500\/40 { border-color: color-mix(in oklab, var(--color-amb=
+er-500) 40%, transparent); }
+}
+  .border-emerald-500\/30 { border-color: rgba(0, 187, 127, 0.3); }
+  @supports (color:color-mix(in lab, red, red)) {
+  .border-emerald-500\/30 { border-color: color-mix(in oklab, var(--color-e=
+merald-500) 30%, transparent); }
+}
+  .border-emerald-500\/40 { border-color: rgba(0, 187, 127, 0.4); }
+  @supports (color:color-mix(in lab, red, red)) {
+  .border-emerald-500\/40 { border-color: color-mix(in oklab, var(--color-e=
+merald-500) 40%, transparent); }
+}
+  .border-indigo-500\/30 { border-color: rgba(98, 95, 255, 0.3); }
+  @supports (color:color-mix(in lab, red, red)) {
+  .border-indigo-500\/30 { border-color: color-mix(in oklab, var(--color-in=
+digo-500) 30%, transparent); }
+}
+  .border-purple-500\/40 { border-color: rgba(172, 75, 255, 0.4); }
+  @supports (color:color-mix(in lab, red, red)) {
+  .border-purple-500\/40 { border-color: color-mix(in oklab, var(--color-pu=
+rple-500) 40%, transparent); }
+}
+  .border-rose-500 { border-color: var(--color-rose-500); }
+  .border-rose-500\/40 { border-color: rgba(255, 35, 87, 0.4); }
+  @supports (color:color-mix(in lab, red, red)) {
+  .border-rose-500\/40 { border-color: color-mix(in oklab, var(--color-rose=
+-500) 40%, transparent); }
+}
+  .border-sky-500 { border-color: var(--color-sky-500); }
+  .border-sky-500\/30 { border-color: rgba(0, 165, 239, 0.3); }
+  @supports (color:color-mix(in lab, red, red)) {
+  .border-sky-500\/30 { border-color: color-mix(in oklab, var(--color-sky-5=
+00) 30%, transparent); }
+}
+  .border-sky-500\/40 { border-color: rgba(0, 165, 239, 0.4); }
+  @supports (color:color-mix(in lab, red, red)) {
+  .border-sky-500\/40 { border-color: color-mix(in oklab, var(--color-sky-5=
+00) 40%, transparent); }
+}
+  .border-sky-500\/50 { border-color: rgba(0, 165, 239, 0.5); }
+  @supports (color:color-mix(in lab, red, red)) {
+  .border-sky-500\/50 { border-color: color-mix(in oklab, var(--color-sky-5=
+00) 50%, transparent); }
+}
+  .border-slate-600\/40 { border-color: rgba(69, 85, 108, 0.4); }
+  @supports (color:color-mix(in lab, red, red)) {
+  .border-slate-600\/40 { border-color: color-mix(in oklab, var(--color-sla=
+te-600) 40%, transparent); }
+}
+  .border-transparent { border-color: rgba(0, 0, 0, 0); }
+  .border-white\/10 { border-color: rgba(255, 255, 255, 0.1); }
+  @supports (color:color-mix(in lab, red, red)) {
+  .border-white\/10 { border-color: color-mix(in oklab, var(--color-white) =
+10%, transparent); }
+}
+  .bg-\[\#0a0f18\]\/88 { background-color: oklab(0.167959 -0.00290803 -0.02=
+04175 / 0.88); }
+  .bg-\[\#0b111c\] { background-color: rgb(11, 17, 28); }
+  .bg-\[\#0b111c\]\/90 { background-color: oklab(0.177452 -0.00340053 -0.02=
+45501 / 0.9); }
+  .bg-\[\#0d1421\] { background-color: rgb(13, 20, 33); }
+  .bg-\[\#0d1421\]\/60 { background-color: oklab(0.191304 -0.00385528 -0.02=
+84183 / 0.6); }
+  .bg-\[\#090d16\] { background-color: rgb(9, 13, 22); }
+  .bg-\[\#181d36\]\/80 { background-color: oklab(0.239742 0.00308821 -0.048=
+3181 / 0.8); }
+  .bg-\[\#101724\] { background-color: rgb(16, 23, 36); }
+  .bg-\[\#101724\]\/80 { background-color: oklab(0.204469 -0.00375414 -0.02=
+79721 / 0.8); }
+  .bg-\[\#101724\]\/85 { background-color: oklab(0.204469 -0.00375414 -0.02=
+79721 / 0.85); }
+  .bg-\[\#101724\]\/90 { background-color: oklab(0.204469 -0.00375414 -0.02=
+79721 / 0.9); }
+  .bg-\[\#101724\]\/92 { background-color: oklab(0.204469 -0.00375414 -0.02=
+79721 / 0.92); }
+  .bg-\[\#101724\]\/95 { background-color: oklab(0.204469 -0.00375414 -0.02=
+79721 / 0.95); }
+  .bg-\[\#132942\]\/80 { background-color: oklab(0.276571 -0.0159186 -0.052=
+054 / 0.8); }
+  .bg-\[\#152033\]\/70 { background-color: oklab(0.243316 -0.00629535 -0.03=
+93284 / 0.7); }
+  .bg-\[\#152033\]\/80 { background-color: oklab(0.243316 -0.00629535 -0.03=
+93284 / 0.8); }
+  .bg-\[\#162033\] { background-color: rgb(22, 32, 51); }
+  .bg-\[\#182234\] { background-color: rgb(24, 34, 52); }
+  .bg-amber-500\/10 { background-color: rgba(249, 156, 0, 0.1); }
+  @supports (color:color-mix(in lab, red, red)) {
+  .bg-amber-500\/10 { background-color: color-mix(in oklab, var(--color-amb=
+er-500) 10%, transparent); }
+}
+  .bg-amber-500\/15 { background-color: rgba(249, 156, 0, 0.15); }
+  @supports (color:color-mix(in lab, red, red)) {
+  .bg-amber-500\/15 { background-color: color-mix(in oklab, var(--color-amb=
+er-500) 15%, transparent); }
+}
+  .bg-black\/60 { background-color: rgba(0, 0, 0, 0.6); }
+  @supports (color:color-mix(in lab, red, red)) {
+  .bg-black\/60 { background-color: color-mix(in oklab, var(--color-black) =
+60%, transparent); }
+}
+  .bg-black\/65 { background-color: rgba(0, 0, 0, 0.65); }
+  @supports (color:color-mix(in lab, red, red)) {
+  .bg-black\/65 { background-color: color-mix(in oklab, var(--color-black) =
+65%, transparent); }
+}
+  .bg-emerald-500\/10 { background-color: rgba(0, 187, 127, 0.1); }
+  @supports (color:color-mix(in lab, red, red)) {
+  .bg-emerald-500\/10 { background-color: color-mix(in oklab, var(--color-e=
+merald-500) 10%, transparent); }
+}
+  .bg-emerald-500\/15 { background-color: rgba(0, 187, 127, 0.15); }
+  @supports (color:color-mix(in lab, red, red)) {
+  .bg-emerald-500\/15 { background-color: color-mix(in oklab, var(--color-e=
+merald-500) 15%, transparent); }
+}
+  .bg-emerald-500\/20 { background-color: rgba(0, 187, 127, 0.2); }
+  @supports (color:color-mix(in lab, red, red)) {
+  .bg-emerald-500\/20 { background-color: color-mix(in oklab, var(--color-e=
+merald-500) 20%, transparent); }
+}
+  .bg-emerald-600 { background-color: var(--color-emerald-600); }
+  .bg-purple-500\/20 { background-color: rgba(172, 75, 255, 0.2); }
+  @supports (color:color-mix(in lab, red, red)) {
+  .bg-purple-500\/20 { background-color: color-mix(in oklab, var(--color-pu=
+rple-500) 20%, transparent); }
+}
+  .bg-rose-500\/20 { background-color: rgba(255, 35, 87, 0.2); }
+  @supports (color:color-mix(in lab, red, red)) {
+  .bg-rose-500\/20 { background-color: color-mix(in oklab, var(--color-rose=
+-500) 20%, transparent); }
+}
+  .bg-rose-600\/20 { background-color: rgba(231, 0, 68, 0.2); }
+  @supports (color:color-mix(in lab, red, red)) {
+  .bg-rose-600\/20 { background-color: color-mix(in oklab, var(--color-rose=
+-600) 20%, transparent); }
+}
+  .bg-sky-500\/10 { background-color: rgba(0, 165, 239, 0.1); }
+  @supports (color:color-mix(in lab, red, red)) {
+  .bg-sky-500\/10 { background-color: color-mix(in oklab, var(--color-sky-5=
+00) 10%, transparent); }
+}
+  .bg-sky-500\/15 { background-color: rgba(0, 165, 239, 0.15); }
+  @supports (color:color-mix(in lab, red, red)) {
+  .bg-sky-500\/15 { background-color: color-mix(in oklab, var(--color-sky-5=
+00) 15%, transparent); }
+}
+  .bg-sky-500\/20 { background-color: rgba(0, 165, 239, 0.2); }
+  @supports (color:color-mix(in lab, red, red)) {
+  .bg-sky-500\/20 { background-color: color-mix(in oklab, var(--color-sky-5=
+00) 20%, transparent); }
+}
+  .bg-sky-600 { background-color: var(--color-sky-600); }
+  .bg-slate-800\/70 { background-color: rgba(29, 41, 61, 0.7); }
+  @supports (color:color-mix(in lab, red, red)) {
+  .bg-slate-800\/70 { background-color: color-mix(in oklab, var(--color-sla=
+te-800) 70%, transparent); }
+}
+  .bg-transparent { background-color: rgba(0, 0, 0, 0); }
+  .bg-white\/5 { background-color: rgba(255, 255, 255, 0.05); }
+  @supports (color:color-mix(in lab, red, red)) {
+  .bg-white\/5 { background-color: color-mix(in oklab, var(--color-white) 5=
+%, transparent); }
+}
+  .bg-gradient-to-b { --tw-gradient-position: to bottom in oklab; backgroun=
+d-image: linear-gradient(var(--tw-gradient-stops)); }
+  .bg-gradient-to-br { --tw-gradient-position: to bottom right in oklab; ba=
+ckground-image: linear-gradient(var(--tw-gradient-stops)); }
+  .bg-gradient-to-r { --tw-gradient-position: to right in oklab; background=
+-image: linear-gradient(var(--tw-gradient-stops)); }
+  .bg-gradient-to-tr { --tw-gradient-position: to top right in oklab; backg=
+round-image: linear-gradient(var(--tw-gradient-stops)); }
+  .from-\[\#0b111c\] { --tw-gradient-from: #0b111c; --tw-gradient-stops: va=
+r(--tw-gradient-via-stops,var(--tw-gradient-position), var(--tw-gradient-fr=
+om) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradie=
+nt-to-position)); }
+  .from-\[\#0b1524\] { --tw-gradient-from: #0b1524; --tw-gradient-stops: va=
+r(--tw-gradient-via-stops,var(--tw-gradient-position), var(--tw-gradient-fr=
+om) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradie=
+nt-to-position)); }
+  .from-\[\#0f172a\] { --tw-gradient-from: #0f172a; --tw-gradient-stops: va=
+r(--tw-gradient-via-stops,var(--tw-gradient-position), var(--tw-gradient-fr=
+om) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradie=
+nt-to-position)); }
+  .from-\[\#070b13\] { --tw-gradient-from: #070b13; --tw-gradient-stops: va=
+r(--tw-gradient-via-stops,var(--tw-gradient-position), var(--tw-gradient-fr=
+om) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradie=
+nt-to-position)); }
+  .from-\[\#090d16\] { --tw-gradient-from: #090d16; --tw-gradient-stops: va=
+r(--tw-gradient-via-stops,var(--tw-gradient-position), var(--tw-gradient-fr=
+om) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradie=
+nt-to-position)); }
+  .from-\[\#111827\] { --tw-gradient-from: #111827; --tw-gradient-stops: va=
+r(--tw-gradient-via-stops,var(--tw-gradient-position), var(--tw-gradient-fr=
+om) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradie=
+nt-to-position)); }
+  .from-sky-600 { --tw-gradient-from: var(--color-sky-600); --tw-gradient-s=
+tops: var(--tw-gradient-via-stops,var(--tw-gradient-position), var(--tw-gra=
+dient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--t=
+w-gradient-to-position)); }
+  .via-\[\#0a101b\] { --tw-gradient-via: #0a101b; --tw-gradient-via-stops: =
+var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from=
+-position), var(--tw-gradient-via) var(--tw-gradient-via-position), var(--t=
+w-gradient-to) var(--tw-gradient-to-position); --tw-gradient-stops: var(--t=
+w-gradient-via-stops); }
+  .via-\[\#1e293b\] { --tw-gradient-via: #1e293b; --tw-gradient-via-stops: =
+var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from=
+-position), var(--tw-gradient-via) var(--tw-gradient-via-position), var(--t=
+w-gradient-to) var(--tw-gradient-to-position); --tw-gradient-stops: var(--t=
+w-gradient-via-stops); }
+  .via-\[\#14172b\] { --tw-gradient-via: #14172b; --tw-gradient-via-stops: =
+var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from=
+-position), var(--tw-gradient-via) var(--tw-gradient-via-position), var(--t=
+w-gradient-to) var(--tw-gradient-to-position); --tw-gradient-stops: var(--t=
+w-gradient-via-stops); }
+  .via-\[\#101827\] { --tw-gradient-via: #101827; --tw-gradient-via-stops: =
+var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from=
+-position), var(--tw-gradient-via) var(--tw-gradient-via-position), var(--t=
+w-gradient-to) var(--tw-gradient-to-position); --tw-gradient-stops: var(--t=
+w-gradient-via-stops); }
+  .via-\[\#112238\] { --tw-gradient-via: #112238; --tw-gradient-via-stops: =
+var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from=
+-position), var(--tw-gradient-via) var(--tw-gradient-via-position), var(--t=
+w-gradient-to) var(--tw-gradient-to-position); --tw-gradient-stops: var(--t=
+w-gradient-via-stops); }
+  .via-blue-600 { --tw-gradient-via: var(--color-blue-600); --tw-gradient-v=
+ia-stops: var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gra=
+dient-from-position), var(--tw-gradient-via) var(--tw-gradient-via-position=
+), var(--tw-gradient-to) var(--tw-gradient-to-position); --tw-gradient-stop=
+s: var(--tw-gradient-via-stops); }
+  .to-\[\#0c1020\] { --tw-gradient-to: #0c1020; --tw-gradient-stops: var(--=
+tw-gradient-via-stops,var(--tw-gradient-position), var(--tw-gradient-from) =
+var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-t=
+o-position)); }
+  .to-\[\#0d1c2e\] { --tw-gradient-to: #0d1c2e; --tw-gradient-stops: var(--=
+tw-gradient-via-stops,var(--tw-gradient-position), var(--tw-gradient-from) =
+var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-t=
+o-position)); }
+  .to-\[\#0d1522\] { --tw-gradient-to: #0d1522; --tw-gradient-stops: var(--=
+tw-gradient-via-stops,var(--tw-gradient-position), var(--tw-gradient-from) =
+var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-t=
+o-position)); }
+  .to-\[\#0f172a\] { --tw-gradient-to: #0f172a; --tw-gradient-stops: var(--=
+tw-gradient-via-stops,var(--tw-gradient-position), var(--tw-gradient-from) =
+var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-t=
+o-position)); }
+  .to-\[\#1e293b\] { --tw-gradient-to: #1e293b; --tw-gradient-stops: var(--=
+tw-gradient-via-stops,var(--tw-gradient-position), var(--tw-gradient-from) =
+var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-t=
+o-position)); }
+  .to-\[\#080d16\] { --tw-gradient-to: #080d16; --tw-gradient-stops: var(--=
+tw-gradient-via-stops,var(--tw-gradient-position), var(--tw-gradient-from) =
+var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-t=
+o-position)); }
+  .to-blue-600 { --tw-gradient-to: var(--color-blue-600); --tw-gradient-sto=
+ps: var(--tw-gradient-via-stops,var(--tw-gradient-position), var(--tw-gradi=
+ent-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-=
+gradient-to-position)); }
+  .to-indigo-500 { --tw-gradient-to: var(--color-indigo-500); --tw-gradient=
+-stops: var(--tw-gradient-via-stops,var(--tw-gradient-position), var(--tw-g=
+radient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(-=
+-tw-gradient-to-position)); }
+  .stroke-1 { stroke-width: 1px; }
+  .object-cover { object-fit: cover; }
+  .p-0 { padding: 0px; }
+  .p-1 { padding: var(--spacing); }
+  .p-1\.5 { padding: calc(var(--spacing) * 1.5); }
+  .p-2 { padding: calc(var(--spacing) * 2); }
+  .p-2\.5 { padding: calc(var(--spacing) * 2.5); }
+  .p-3 { padding: calc(var(--spacing) * 3); }
+  .p-3\.5 { padding: calc(var(--spacing) * 3.5); }
+  .p-4 { padding: calc(var(--spacing) * 4); }
+  .p-5 { padding: calc(var(--spacing) * 5); }
+  .p-6 { padding: calc(var(--spacing) * 6); }
+  .p-8 { padding: calc(var(--spacing) * 8); }
+  .p-10 { padding: calc(var(--spacing) * 10); }
+  .px-1 { padding-inline: var(--spacing); }
+  .px-1\.5 { padding-inline: calc(var(--spacing) * 1.5); }
+  .px-2 { padding-inline: calc(var(--spacing) * 2); }
+  .px-2\.5 { padding-inline: calc(var(--spacing) * 2.5); }
+  .px-3 { padding-inline: calc(var(--spacing) * 3); }
+  .px-3\.5 { padding-inline: calc(var(--spacing) * 3.5); }
+  .px-4 { padding-inline: calc(var(--spacing) * 4); }
+  .px-5 { padding-inline: calc(var(--spacing) * 5); }
+  .px-6 { padding-inline: calc(var(--spacing) * 6); }
+  .py-0\.5 { padding-block: calc(var(--spacing) * .5); }
+  .py-1 { padding-block: var(--spacing); }
+  .py-1\.5 { padding-block: calc(var(--spacing) * 1.5); }
+  .py-2 { padding-block: calc(var(--spacing) * 2); }
+  .py-2\.5 { padding-block: calc(var(--spacing) * 2.5); }
+  .py-3 { padding-block: calc(var(--spacing) * 3); }
+  .pt-2 { padding-top: calc(var(--spacing) * 2); }
+  .pt-3 { padding-top: calc(var(--spacing) * 3); }
+  .pt-4 { padding-top: calc(var(--spacing) * 4); }
+  .pt-5 { padding-top: calc(var(--spacing) * 5); }
+  .pb-1 { padding-bottom: var(--spacing); }
+  .pb-2 { padding-bottom: calc(var(--spacing) * 2); }
+  .pb-3 { padding-bottom: calc(var(--spacing) * 3); }
+  .pb-4 { padding-bottom: calc(var(--spacing) * 4); }
+  .pl-2 { padding-left: calc(var(--spacing) * 2); }
+  .pl-3 { padding-left: calc(var(--spacing) * 3); }
+  .pl-5 { padding-left: calc(var(--spacing) * 5); }
+  .text-center { text-align: center; }
+  .text-left { text-align: left; }
+  .text-right { text-align: right; }
+  .font-mono { font-family: var(--font-mono); }
+  .font-sans { font-family: var(--font-sans); }
+  .text-2xl { font-size: var(--text-2xl); line-height: var(--tw-leading,var=
+(--text-2xl--line-height)); }
+  .text-base { font-size: var(--text-base); line-height: var(--tw-leading,v=
+ar(--text-base--line-height)); }
+  .text-lg { font-size: var(--text-lg); line-height: var(--tw-leading,var(-=
+-text-lg--line-height)); }
+  .text-sm { font-size: var(--text-sm); line-height: var(--tw-leading,var(-=
+-text-sm--line-height)); }
+  .text-xl { font-size: var(--text-xl); line-height: var(--tw-leading,var(-=
+-text-xl--line-height)); }
+  .text-xs { font-size: var(--text-xs); line-height: var(--tw-leading,var(-=
+-text-xs--line-height)); }
+  .text-\[10px\] { font-size: 10px; }
+  .text-\[11px\] { font-size: 11px; }
+  .leading-6 { --tw-leading: calc(var(--spacing) * 6); line-height: calc(va=
+r(--spacing) * 6); }
+  .leading-relaxed { --tw-leading: var(--leading-relaxed); line-height: var=
+(--leading-relaxed); }
+  .leading-snug { --tw-leading: var(--leading-snug); line-height: var(--lea=
+ding-snug); }
+  .font-bold { --tw-font-weight: var(--font-weight-bold); font-weight: var(=
+--font-weight-bold); }
+  .font-medium { --tw-font-weight: var(--font-weight-medium); font-weight: =
+var(--font-weight-medium); }
+  .font-semibold { --tw-font-weight: var(--font-weight-semibold); font-weig=
+ht: var(--font-weight-semibold); }
+  .tracking-\[0\.2em\] { --tw-tracking: .2em; letter-spacing: 0.2em; }
+  .tracking-tight { --tw-tracking: var(--tracking-tight); letter-spacing: v=
+ar(--tracking-tight); }
+  .tracking-wide { --tw-tracking: var(--tracking-wide); letter-spacing: var=
+(--tracking-wide); }
+  .text-balance { text-wrap: balance; }
+  .whitespace-nowrap { white-space: nowrap; }
+  .whitespace-pre-wrap { white-space: pre-wrap; }
+  .text-amber-200 { color: var(--color-amber-200); }
+  .text-amber-300 { color: var(--color-amber-300); }
+  .text-amber-400 { color: var(--color-amber-400); }
+  .text-emerald-200 { color: var(--color-emerald-200); }
+  .text-emerald-300 { color: var(--color-emerald-300); }
+  .text-emerald-300\/80 { color: rgba(94, 233, 181, 0.8); }
+  @supports (color:color-mix(in lab, red, red)) {
+  .text-emerald-300\/80 { color: color-mix(in oklab, var(--color-emerald-30=
+0) 80%, transparent); }
+}
+  .text-emerald-400 { color: var(--color-emerald-400); }
+  .text-purple-300 { color: var(--color-purple-300); }
+  .text-rose-300 { color: var(--color-rose-300); }
+  .text-sky-100 { color: var(--color-sky-100); }
+  .text-sky-300 { color: var(--color-sky-300); }
+  .text-sky-400 { color: var(--color-sky-400); }
+  .text-sky-400\/70 { color: rgba(0, 188, 254, 0.7); }
+  @supports (color:color-mix(in lab, red, red)) {
+  .text-sky-400\/70 { color: color-mix(in oklab, var(--color-sky-400) 70%, =
+transparent); }
+}
+  .text-sky-400\/80 { color: rgba(0, 188, 254, 0.8); }
+  @supports (color:color-mix(in lab, red, red)) {
+  .text-sky-400\/80 { color: color-mix(in oklab, var(--color-sky-400) 80%, =
+transparent); }
+}
+  .text-sky-600 { color: var(--color-sky-600); }
+  .text-slate-50 { color: var(--color-slate-50); }
+  .text-slate-100 { color: var(--color-slate-100); }
+  .text-slate-200 { color: var(--color-slate-200); }
+  .text-slate-300 { color: var(--color-slate-300); }
+  .text-slate-400 { color: var(--color-slate-400); }
+  .text-slate-500 { color: var(--color-slate-500); }
+  .text-slate-600 { color: var(--color-slate-600); }
+  .text-white { color: var(--color-white); }
+  .capitalize { text-transform: capitalize; }
+  .uppercase { text-transform: uppercase; }
+  .italic { font-style: italic; }
+  .tabular-nums { --tw-numeric-spacing: tabular-nums; font-variant-numeric:=
+ var(--tw-ordinal, ) var(--tw-slashed-zero, ) var(--tw-numeric-figure, ) va=
+r(--tw-numeric-spacing, ) var(--tw-numeric-fraction, ); }
+  .accent-sky-500 { accent-color: var(--color-sky-500); }
+  .shadow-2xl { --tw-shadow: 0 25px 50px -12px var(--tw-shadow-color,#00000=
+040); box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(=
+--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow); }
+  .shadow-lg { --tw-shadow: 0 10px 15px -3px var(--tw-shadow-color,#0000001=
+a), 0 4px 6px -4px var(--tw-shadow-color,#0000001a); box-shadow: var(--tw-i=
+nset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), va=
+r(--tw-ring-shadow), var(--tw-shadow); }
+  .shadow-md { --tw-shadow: 0 4px 6px -1px var(--tw-shadow-color,#0000001a)=
+, 0 2px 4px -2px var(--tw-shadow-color,#0000001a); box-shadow: var(--tw-ins=
+et-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(=
+--tw-ring-shadow), var(--tw-shadow); }
+  .shadow-sm { --tw-shadow: 0 1px 3px 0 var(--tw-shadow-color,#0000001a), 0=
+ 1px 2px -1px var(--tw-shadow-color,#0000001a); box-shadow: var(--tw-inset-=
+shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--t=
+w-ring-shadow), var(--tw-shadow); }
+  .ring-2 { --tw-ring-shadow: var(--tw-ring-inset, ) 0 0 0 calc(2px + var(-=
+-tw-ring-offset-width)) var(--tw-ring-color,currentcolor); box-shadow: var(=
+--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shado=
+w), var(--tw-ring-shadow), var(--tw-shadow); }
+  .shadow-emerald-500\/20 { --tw-shadow-color: #00bb7f33; }
+  @supports (color:color-mix(in lab, red, red)) {
+  .shadow-emerald-500\/20 { --tw-shadow-color: color-mix(in oklab, color-mi=
+x(in oklab, var(--color-emerald-500) 20%, transparent) var(--tw-shadow-alph=
+a), transparent); }
+}
+  .shadow-sky-500\/20 { --tw-shadow-color: #00a5ef33; }
+  @supports (color:color-mix(in lab, red, red)) {
+  .shadow-sky-500\/20 { --tw-shadow-color: color-mix(in oklab, color-mix(in=
+ oklab, var(--color-sky-500) 20%, transparent) var(--tw-shadow-alpha), tran=
+sparent); }
+}
+  .ring-sky-500 { --tw-ring-color: var(--color-sky-500); }
+  .outline { outline-style: var(--tw-outline-style); outline-width: 1px; }
+  .filter { filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contra=
+st, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(-=
+-tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, ); }
+  .backdrop-blur-sm { --tw-backdrop-blur: blur(var(--blur-sm)); backdrop-fi=
+lter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-ba=
+ckdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rot=
+ate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-ba=
+ckdrop-saturate, ) var(--tw-backdrop-sepia, ); }
+  .transition-all { transition-property: all; transition-timing-function: v=
+ar(--tw-ease,var(--default-transition-timing-function)); transition-duratio=
+n: var(--tw-duration,var(--default-transition-duration)); }
+  .transition-colors { transition-property: color, background-color, border=
+-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-f=
+rom, --tw-gradient-via, --tw-gradient-to; transition-timing-function: var(-=
+-tw-ease,var(--default-transition-timing-function)); transition-duration: v=
+ar(--tw-duration,var(--default-transition-duration)); }
+  .transition-transform { transition-property: transform, translate, scale,=
+ rotate; transition-timing-function: var(--tw-ease,var(--default-transition=
+-timing-function)); transition-duration: var(--tw-duration,var(--default-tr=
+ansition-duration)); }
+  .duration-200 { --tw-duration: .2s; transition-duration: 0.2s; }
+  .duration-500 { --tw-duration: .5s; transition-duration: 0.5s; }
+  .outline-none { --tw-outline-style: none; outline-style: none; }
+  .select-none { user-select: none; }
+  .ring-inset { --tw-ring-inset: inset; }
+  @media (hover: hover) {
+  :is(:where(.group):hover .group-hover\:scale-105) { --tw-scale-x: 105%; -=
+-tw-scale-y: 105%; --tw-scale-z: 105%; scale: var(--tw-scale-x) var(--tw-sc=
+ale-y); }
+  .hover\:border-sky-500\/40:hover { border-color: rgba(0, 165, 239, 0.4); =
+}
+  @supports (color:color-mix(in lab, red, red)) {
+  .hover\:border-sky-500\/40:hover { border-color: color-mix(in oklab, var(=
+--color-sky-500) 40%, transparent); }
+}
+  .hover\:border-sky-500\/50:hover { border-color: rgba(0, 165, 239, 0.5); =
+}
+  @supports (color:color-mix(in lab, red, red)) {
+  .hover\:border-sky-500\/50:hover { border-color: color-mix(in oklab, var(=
+--color-sky-500) 50%, transparent); }
+}
+  .hover\:border-slate-500:hover { border-color: var(--color-slate-500); }
+  .hover\:bg-\[\#1e2c45\]:hover { background-color: rgb(30, 44, 69); }
+  .hover\:bg-\[\#212e45\]:hover { background-color: rgb(33, 46, 69); }
+  .hover\:bg-\[\#101724\]\/60:hover { background-color: oklab(0.204469 -0.0=
+0375414 -0.0279721 / 0.6); }
+  .hover\:bg-\[\#182234\]:hover { background-color: rgb(24, 34, 52); }
+  .hover\:bg-\[\#192335\]:hover { background-color: rgb(25, 35, 53); }
+  .hover\:bg-\[\#223047\]:hover { background-color: rgb(34, 48, 71); }
+  .hover\:bg-emerald-500:hover { background-color: var(--color-emerald-500)=
+; }
+  .hover\:bg-sky-500:hover { background-color: var(--color-sky-500); }
+  .hover\:bg-white\/10:hover { background-color: rgba(255, 255, 255, 0.1); =
+}
+  @supports (color:color-mix(in lab, red, red)) {
+  .hover\:bg-white\/10:hover { background-color: color-mix(in oklab, var(--=
+color-white) 10%, transparent); }
+}
+  .hover\:from-sky-500:hover { --tw-gradient-from: var(--color-sky-500); --=
+tw-gradient-stops: var(--tw-gradient-via-stops,var(--tw-gradient-position),=
+ var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradien=
+t-to) var(--tw-gradient-to-position)); }
+  .hover\:to-blue-500:hover { --tw-gradient-to: var(--color-blue-500); --tw=
+-gradient-stops: var(--tw-gradient-via-stops,var(--tw-gradient-position), v=
+ar(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-=
+to) var(--tw-gradient-to-position)); }
+  .hover\:text-red-400:hover { color: var(--color-red-400); }
+  .hover\:text-sky-300:hover { color: var(--color-sky-300); }
+  .hover\:text-slate-100:hover { color: var(--color-slate-100); }
+  .hover\:text-slate-200:hover { color: var(--color-slate-200); }
+  .hover\:text-white:hover { color: var(--color-white); }
+  .hover\:underline:hover { text-decoration-line: underline; }
+}
+  .focus\:border-emerald-500:focus { border-color: var(--color-emerald-500)=
+; }
+  .focus\:border-sky-500:focus { border-color: var(--color-sky-500); }
+  .focus\:ring-0:focus { --tw-ring-shadow: var(--tw-ring-inset, ) 0 0 0 cal=
+c(0px + var(--tw-ring-offset-width)) var(--tw-ring-color,currentcolor); box=
+-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring=
+-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow); }
+  .disabled\:opacity-30:disabled { opacity: 0.3; }
+  .disabled\:opacity-40:disabled { opacity: 0.4; }
+  .disabled\:opacity-50:disabled { opacity: 0.5; }
+  @media (width >=3D 40rem) {
+  .sm\:flex { display: flex; }
+  .sm\:inline { display: inline; }
+  .sm\:max-w-\[215px\] { max-width: 215px; }
+  .sm\:min-w-\[240px\] { min-width: 240px; }
+  .sm\:min-w-\[260px\] { min-width: 260px; }
+  .sm\:min-w-\[300px\] { min-width: 300px; }
+  .sm\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0px, 1fr)); }
+  .sm\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0px, 1fr)); }
+  .sm\:p-6 { padding: calc(var(--spacing) * 6); }
+  .sm\:p-8 { padding: calc(var(--spacing) * 8); }
+  .sm\:p-12 { padding: calc(var(--spacing) * 12); }
+  .sm\:px-5 { padding-inline: calc(var(--spacing) * 5); }
+  .sm\:px-6 { padding-inline: calc(var(--spacing) * 6); }
+  .sm\:text-2xl { font-size: var(--text-2xl); line-height: var(--tw-leading=
+,var(--text-2xl--line-height)); }
+  .sm\:text-3xl { font-size: var(--text-3xl); line-height: var(--tw-leading=
+,var(--text-3xl--line-height)); }
+  .sm\:text-4xl { font-size: var(--text-4xl); line-height: var(--tw-leading=
+,var(--text-4xl--line-height)); }
+  .sm\:text-base { font-size: var(--text-base); line-height: var(--tw-leadi=
+ng,var(--text-base--line-height)); }
+  .sm\:text-lg { font-size: var(--text-lg); line-height: var(--tw-leading,v=
+ar(--text-lg--line-height)); }
+  .sm\:text-sm { font-size: var(--text-sm); line-height: var(--tw-leading,v=
+ar(--text-sm--line-height)); }
+}
+  @media (width >=3D 48rem) {
+  .md\:static { position: static; }
+  .md\:hidden { display: none; }
+  .md\:inline { display: inline; }
+  .md\:translate-x-0 { --tw-translate-x: 0px; translate: var(--tw-translate=
+-x) var(--tw-translate-y); }
+  .md\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0px, 1fr)); }
+  .md\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0px, 1fr)); }
+  .md\:flex-row { flex-direction: row; }
+  .md\:border-r { border-right-style: var(--tw-border-style); border-right-=
+width: 1px; }
+  .md\:border-b-0 { border-bottom-style: var(--tw-border-style); border-bot=
+tom-width: 0px; }
+  .md\:p-8 { padding: calc(var(--spacing) * 8); }
+}
+  @media (width >=3D 64rem) {
+  .lg\:w-80 { width: calc(var(--spacing) * 80); }
+  .lg\:w-88 { width: calc(var(--spacing) * 88); }
+  .lg\:w-96 { width: calc(var(--spacing) * 96); }
+  .lg\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0px, 1fr)); }
+  .lg\:flex-row { flex-direction: row; }
+  .lg\:border-r { border-right-style: var(--tw-border-style); border-right-=
+width: 1px; }
+  .lg\:border-b-0 { border-bottom-style: var(--tw-border-style); border-bot=
+tom-width: 0px; }
+}
+  @media (width >=3D 80rem) {
+  .xl\:order-2 { order: 2; }
+  .xl\:order-3 { order: 3; }
+  .xl\:w-auto { width: auto; }
+}
+}
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+
+::-webkit-scrollbar-track { background: 0px 0px; }
+
+::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.2); border-ra=
+dius: 9999px; }
+
+::-webkit-scrollbar-thumb:hover { background: rgba(148, 163, 184, 0.35); }
+
+@property --tw-translate-x { syntax: "*"; inherits: false; initial-value: 0=
+; }
+
+@property --tw-translate-y { syntax: "*"; inherits: false; initial-value: 0=
+; }
+
+@property --tw-translate-z { syntax: "*"; inherits: false; initial-value: 0=
+; }
+
+@property --tw-rotate-x { syntax: "*"; inherits: false; }
+
+@property --tw-rotate-y { syntax: "*"; inherits: false; }
+
+@property --tw-rotate-z { syntax: "*"; inherits: false; }
+
+@property --tw-skew-x { syntax: "*"; inherits: false; }
+
+@property --tw-skew-y { syntax: "*"; inherits: false; }
+
+@property --tw-space-y-reverse { syntax: "*"; inherits: false; initial-valu=
+e: 0; }
+
+@property --tw-border-style { syntax: "*"; inherits: false; initial-value: =
+solid; }
+
+@property --tw-gradient-position { syntax: "*"; inherits: false; }
+
+@property --tw-gradient-from { syntax: "<color>"; inherits: false; initial-=
+value: #0000; }
+
+@property --tw-gradient-via { syntax: "<color>"; inherits: false; initial-v=
+alue: #0000; }
+
+@property --tw-gradient-to { syntax: "<color>"; inherits: false; initial-va=
+lue: #0000; }
+
+@property --tw-gradient-stops { syntax: "*"; inherits: false; }
+
+@property --tw-gradient-via-stops { syntax: "*"; inherits: false; }
+
+@property --tw-gradient-from-position { syntax: "<length-percentage>"; inhe=
+rits: false; initial-value: 0%; }
+
+@property --tw-gradient-via-position { syntax: "<length-percentage>"; inher=
+its: false; initial-value: 50%; }
+
+@property --tw-gradient-to-position { syntax: "<length-percentage>"; inheri=
+ts: false; initial-value: 100%; }
+
+@property --tw-leading { syntax: "*"; inherits: false; }
+
+@property --tw-font-weight { syntax: "*"; inherits: false; }
+
+@property --tw-tracking { syntax: "*"; inherits: false; }
+
+@property --tw-ordinal { syntax: "*"; inherits: false; }
+
+@property --tw-slashed-zero { syntax: "*"; inherits: false; }
+
+@property --tw-numeric-figure { syntax: "*"; inherits: false; }
+
+@property --tw-numeric-spacing { syntax: "*"; inherits: false; }
+
+@property --tw-numeric-fraction { syntax: "*"; inherits: false; }
+
+@property --tw-shadow { syntax: "*"; inherits: false; initial-value: 0 0 #0=
+000; }
+
+@property --tw-shadow-color { syntax: "*"; inherits: false; }
+
+@property --tw-shadow-alpha { syntax: "<percentage>"; inherits: false; init=
+ial-value: 100%; }
+
+@property --tw-inset-shadow { syntax: "*"; inherits: false; initial-value: =
+0 0 #0000; }
+
+@property --tw-inset-shadow-color { syntax: "*"; inherits: false; }
+
+@property --tw-inset-shadow-alpha { syntax: "<percentage>"; inherits: false=
+; initial-value: 100%; }
+
+@property --tw-ring-color { syntax: "*"; inherits: false; }
+
+@property --tw-ring-shadow { syntax: "*"; inherits: false; initial-value: 0=
+ 0 #0000; }
+
+@property --tw-inset-ring-color { syntax: "*"; inherits: false; }
+
+@property --tw-inset-ring-shadow { syntax: "*"; inherits: false; initial-va=
+lue: 0 0 #0000; }
+
+@property --tw-ring-inset { syntax: "*"; inherits: false; }
+
+@property --tw-ring-offset-width { syntax: "<length>"; inherits: false; ini=
+tial-value: 0; }
+
+@property --tw-ring-offset-color { syntax: "*"; inherits: false; initial-va=
+lue: #fff; }
+
+@property --tw-ring-offset-shadow { syntax: "*"; inherits: false; initial-v=
+alue: 0 0 #0000; }
+
+@property --tw-outline-style { syntax: "*"; inherits: false; initial-value:=
+ solid; }
+
+@property --tw-blur { syntax: "*"; inherits: false; }
+
+@property --tw-brightness { syntax: "*"; inherits: false; }
+
+@property --tw-contrast { syntax: "*"; inherits: false; }
+
+@property --tw-grayscale { syntax: "*"; inherits: false; }
+
+@property --tw-hue-rotate { syntax: "*"; inherits: false; }
+
+@property --tw-invert { syntax: "*"; inherits: false; }
+
+@property --tw-opacity { syntax: "*"; inherits: false; }
+
+@property --tw-saturate { syntax: "*"; inherits: false; }
+
+@property --tw-sepia { syntax: "*"; inherits: false; }
+
+@property --tw-drop-shadow { syntax: "*"; inherits: false; }
+
+@property --tw-drop-shadow-color { syntax: "*"; inherits: false; }
+
+@property --tw-drop-shadow-alpha { syntax: "<percentage>"; inherits: false;=
+ initial-value: 100%; }
+
+@property --tw-drop-shadow-size { syntax: "*"; inherits: false; }
+
+@property --tw-backdrop-blur { syntax: "*"; inherits: false; }
+
+@property --tw-backdrop-brightness { syntax: "*"; inherits: false; }
+
+@property --tw-backdrop-contrast { syntax: "*"; inherits: false; }
+
+@property --tw-backdrop-grayscale { syntax: "*"; inherits: false; }
+
+@property --tw-backdrop-hue-rotate { syntax: "*"; inherits: false; }
+
+@property --tw-backdrop-invert { syntax: "*"; inherits: false; }
+
+@property --tw-backdrop-opacity { syntax: "*"; inherits: false; }
+
+@property --tw-backdrop-saturate { syntax: "*"; inherits: false; }
+
+@property --tw-backdrop-sepia { syntax: "*"; inherits: false; }
+
+@property --tw-duration { syntax: "*"; inherits: false; }
+
+@property --tw-scale-x { syntax: "*"; inherits: false; initial-value: 1; }
+
+@property --tw-scale-y { syntax: "*"; inherits: false; initial-value: 1; }
+
+@property --tw-scale-z { syntax: "*"; inherits: false; initial-value: 1; }
+
+@keyframes spin {=20
+  100% { transform: rotate(360deg); }
+}
+------MultipartBoundary--kszJHd8c69icr8df1T1KDaK59S4msJWZDyDlAj1pn3----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap
+
+@charset "utf-8";
+
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight=
+: 400; font-display: swap; src: url("https://fonts.gstatic.com/l/font?kit=
+=3DtDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYUjKPx3cwhsk&ske=
+y=3D48ad01c60053c2ae&v=3Dv24") format("woff2"); unicode-range: U+460-52F, U=
++1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
+
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight=
+: 400; font-display: swap; src: url("https://fonts.gstatic.com/l/font?kit=
+=3DtDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYUjKPxTcwhsk&ske=
+y=3D48ad01c60053c2ae&v=3Dv24") format("woff2"); unicode-range: U+301, U+400=
+-45F, U+490-491, U+4B0-4B1, U+2116; }
+
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight=
+: 400; font-display: swap; src: url("https://fonts.gstatic.com/l/font?kit=
+=3DtDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYUjKPxPcwhsk&ske=
+y=3D48ad01c60053c2ae&v=3Dv24") format("woff2"); unicode-range: U+370-377, U=
++37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3FF; }
+
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight=
+: 400; font-display: swap; src: url("https://fonts.gstatic.com/l/font?kit=
+=3DtDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYUjKPx_cwhsk&ske=
+y=3D48ad01c60053c2ae&v=3Dv24") format("woff2"); unicode-range: U+102-103, U=
++110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304,=
+ U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB; }
+
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight=
+: 400; font-display: swap; src: url("https://fonts.gstatic.com/l/font?kit=
+=3DtDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYUjKPx7cwhsk&ske=
+y=3D48ad01c60053c2ae&v=3Dv24") format("woff2"); unicode-range: U+100-2BA, U=
++2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF=
+, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C6=
+0-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight=
+: 400; font-display: swap; src: url("https://fonts.gstatic.com/l/font?kit=
+=3DtDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYUjKPxDcwg&skey=
+=3D48ad01c60053c2ae&v=3Dv24") format("woff2"); unicode-range: U+0-FF, U+131=
+, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-20=
+6F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight=
+: 500; font-display: swap; src: url("https://fonts.gstatic.com/l/font?kit=
+=3DtDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYUjKPx3cwhsk&ske=
+y=3D48ad01c60053c2ae&v=3Dv24") format("woff2"); unicode-range: U+460-52F, U=
++1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
+
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight=
+: 500; font-display: swap; src: url("https://fonts.gstatic.com/l/font?kit=
+=3DtDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYUjKPxTcwhsk&ske=
+y=3D48ad01c60053c2ae&v=3Dv24") format("woff2"); unicode-range: U+301, U+400=
+-45F, U+490-491, U+4B0-4B1, U+2116; }
+
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight=
+: 500; font-display: swap; src: url("https://fonts.gstatic.com/l/font?kit=
+=3DtDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYUjKPxPcwhsk&ske=
+y=3D48ad01c60053c2ae&v=3Dv24") format("woff2"); unicode-range: U+370-377, U=
++37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3FF; }
+
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight=
+: 500; font-display: swap; src: url("https://fonts.gstatic.com/l/font?kit=
+=3DtDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYUjKPx_cwhsk&ske=
+y=3D48ad01c60053c2ae&v=3Dv24") format("woff2"); unicode-range: U+102-103, U=
++110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304,=
+ U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB; }
+
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight=
+: 500; font-display: swap; src: url("https://fonts.gstatic.com/l/font?kit=
+=3DtDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYUjKPx7cwhsk&ske=
+y=3D48ad01c60053c2ae&v=3Dv24") format("woff2"); unicode-range: U+100-2BA, U=
++2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF=
+, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C6=
+0-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight=
+: 500; font-display: swap; src: url("https://fonts.gstatic.com/l/font?kit=
+=3DtDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYUjKPxDcwg&skey=
+=3D48ad01c60053c2ae&v=3Dv24") format("woff2"); unicode-range: U+0-FF, U+131=
+, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-20=
+6F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight=
+: 600; font-display: swap; src: url("https://fonts.gstatic.com/l/font?kit=
+=3DtDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYUjKPx3cwhsk&ske=
+y=3D48ad01c60053c2ae&v=3Dv24") format("woff2"); unicode-range: U+460-52F, U=
++1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
+
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight=
+: 600; font-display: swap; src: url("https://fonts.gstatic.com/l/font?kit=
+=3DtDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYUjKPxTcwhsk&ske=
+y=3D48ad01c60053c2ae&v=3Dv24") format("woff2"); unicode-range: U+301, U+400=
+-45F, U+490-491, U+4B0-4B1, U+2116; }
+
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight=
+: 600; font-display: swap; src: url("https://fonts.gstatic.com/l/font?kit=
+=3DtDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYUjKPxPcwhsk&ske=
+y=3D48ad01c60053c2ae&v=3Dv24") format("woff2"); unicode-range: U+370-377, U=
++37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3FF; }
+
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight=
+: 600; font-display: swap; src: url("https://fonts.gstatic.com/l/font?kit=
+=3DtDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYUjKPx_cwhsk&ske=
+y=3D48ad01c60053c2ae&v=3Dv24") format("woff2"); unicode-range: U+102-103, U=
++110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304,=
+ U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB; }
+
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight=
+: 600; font-display: swap; src: url("https://fonts.gstatic.com/l/font?kit=
+=3DtDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYUjKPx7cwhsk&ske=
+y=3D48ad01c60053c2ae&v=3Dv24") format("woff2"); unicode-range: U+100-2BA, U=
++2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF=
+, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C6=
+0-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight=
+: 600; font-display: swap; src: url("https://fonts.gstatic.com/l/font?kit=
+=3DtDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYUjKPxDcwg&skey=
+=3D48ad01c60053c2ae&v=3Dv24") format("woff2"); unicode-range: U+0-FF, U+131=
+, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-20=
+6F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: "Plus Jakarta Sans"; font-style: normal; font-wei=
+ght: 400; font-display: swap; src: url("https://fonts.gstatic.com/l/font?ki=
+t=3DLDIWaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_qU6vQTckyDQbQcCl6HUHv2zRNuz=
+X&skey=3Dca4b9e62a7d41df5&v=3Dv12") format("woff2"); unicode-range: U+460-5=
+2F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
+
+@font-face { font-family: "Plus Jakarta Sans"; font-style: normal; font-wei=
+ght: 400; font-display: swap; src: url("https://fonts.gstatic.com/l/font?ki=
+t=3DLDIWaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_qU6vQTckyDQbQcCl6HUHv27RNuz=
+X&skey=3Dca4b9e62a7d41df5&v=3Dv12") format("woff2"); unicode-range: U+102-1=
+03, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303=
+-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB; }
+
+@font-face { font-family: "Plus Jakarta Sans"; font-style: normal; font-wei=
+ght: 400; font-display: swap; src: url("https://fonts.gstatic.com/l/font?ki=
+t=3DLDIWaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_qU6vQTckyDQbQcCl6HUHv2_RNuz=
+X&skey=3Dca4b9e62a7d41df5&v=3Dv12") format("woff2"); unicode-range: U+100-2=
+BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00=
+-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, =
+U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: "Plus Jakarta Sans"; font-style: normal; font-wei=
+ght: 400; font-display: swap; src: url("https://fonts.gstatic.com/l/font?ki=
+t=3DLDIWaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_qU6vQTckyDQbQcCl6HUHv2HRNg&=
+skey=3Dca4b9e62a7d41df5&v=3Dv12") format("woff2"); unicode-range: U+0-FF, U=
++131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+200=
+0-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: "Plus Jakarta Sans"; font-style: normal; font-wei=
+ght: 500; font-display: swap; src: url("https://fonts.gstatic.com/l/font?ki=
+t=3DLDIWaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_qU6vQTckyDQbQcCl6HUHv2zRNuz=
+X&skey=3Dca4b9e62a7d41df5&v=3Dv12") format("woff2"); unicode-range: U+460-5=
+2F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
+
+@font-face { font-family: "Plus Jakarta Sans"; font-style: normal; font-wei=
+ght: 500; font-display: swap; src: url("https://fonts.gstatic.com/l/font?ki=
+t=3DLDIWaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_qU6vQTckyDQbQcCl6HUHv27RNuz=
+X&skey=3Dca4b9e62a7d41df5&v=3Dv12") format("woff2"); unicode-range: U+102-1=
+03, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303=
+-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB; }
+
+@font-face { font-family: "Plus Jakarta Sans"; font-style: normal; font-wei=
+ght: 500; font-display: swap; src: url("https://fonts.gstatic.com/l/font?ki=
+t=3DLDIWaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_qU6vQTckyDQbQcCl6HUHv2_RNuz=
+X&skey=3Dca4b9e62a7d41df5&v=3Dv12") format("woff2"); unicode-range: U+100-2=
+BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00=
+-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, =
+U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: "Plus Jakarta Sans"; font-style: normal; font-wei=
+ght: 500; font-display: swap; src: url("https://fonts.gstatic.com/l/font?ki=
+t=3DLDIWaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_qU6vQTckyDQbQcCl6HUHv2HRNg&=
+skey=3Dca4b9e62a7d41df5&v=3Dv12") format("woff2"); unicode-range: U+0-FF, U=
++131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+200=
+0-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: "Plus Jakarta Sans"; font-style: normal; font-wei=
+ght: 600; font-display: swap; src: url("https://fonts.gstatic.com/l/font?ki=
+t=3DLDIWaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_qU6vQTckyDQbQcCl6HUHv2zRNuz=
+X&skey=3Dca4b9e62a7d41df5&v=3Dv12") format("woff2"); unicode-range: U+460-5=
+2F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
+
+@font-face { font-family: "Plus Jakarta Sans"; font-style: normal; font-wei=
+ght: 600; font-display: swap; src: url("https://fonts.gstatic.com/l/font?ki=
+t=3DLDIWaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_qU6vQTckyDQbQcCl6HUHv27RNuz=
+X&skey=3Dca4b9e62a7d41df5&v=3Dv12") format("woff2"); unicode-range: U+102-1=
+03, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303=
+-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB; }
+
+@font-face { font-family: "Plus Jakarta Sans"; font-style: normal; font-wei=
+ght: 600; font-display: swap; src: url("https://fonts.gstatic.com/l/font?ki=
+t=3DLDIWaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_qU6vQTckyDQbQcCl6HUHv2_RNuz=
+X&skey=3Dca4b9e62a7d41df5&v=3Dv12") format("woff2"); unicode-range: U+100-2=
+BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00=
+-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, =
+U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: "Plus Jakarta Sans"; font-style: normal; font-wei=
+ght: 600; font-display: swap; src: url("https://fonts.gstatic.com/l/font?ki=
+t=3DLDIWaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_qU6vQTckyDQbQcCl6HUHv2HRNg&=
+skey=3Dca4b9e62a7d41df5&v=3Dv12") format("woff2"); unicode-range: U+0-FF, U=
++131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+200=
+0-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: "Plus Jakarta Sans"; font-style: normal; font-wei=
+ght: 700; font-display: swap; src: url("https://fonts.gstatic.com/l/font?ki=
+t=3DLDIWaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_qU6vQTckyDQbQcCl6HUHv2zRNuz=
+X&skey=3Dca4b9e62a7d41df5&v=3Dv12") format("woff2"); unicode-range: U+460-5=
+2F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
+
+@font-face { font-family: "Plus Jakarta Sans"; font-style: normal; font-wei=
+ght: 700; font-display: swap; src: url("https://fonts.gstatic.com/l/font?ki=
+t=3DLDIWaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_qU6vQTckyDQbQcCl6HUHv27RNuz=
+X&skey=3Dca4b9e62a7d41df5&v=3Dv12") format("woff2"); unicode-range: U+102-1=
+03, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303=
+-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB; }
+
+@font-face { font-family: "Plus Jakarta Sans"; font-style: normal; font-wei=
+ght: 700; font-display: swap; src: url("https://fonts.gstatic.com/l/font?ki=
+t=3DLDIWaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_qU6vQTckyDQbQcCl6HUHv2_RNuz=
+X&skey=3Dca4b9e62a7d41df5&v=3Dv12") format("woff2"); unicode-range: U+100-2=
+BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00=
+-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, =
+U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: "Plus Jakarta Sans"; font-style: normal; font-wei=
+ght: 700; font-display: swap; src: url("https://fonts.gstatic.com/l/font?ki=
+t=3DLDIWaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_qU6vQTckyDQbQcCl6HUHv2HRNg&=
+skey=3Dca4b9e62a7d41df5&v=3Dv12") format("woff2"); unicode-range: U+0-FF, U=
++131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+200=
+0-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+------MultipartBoundary--kszJHd8c69icr8df1T1KDaK59S4msJWZDyDlAj1pn3------
